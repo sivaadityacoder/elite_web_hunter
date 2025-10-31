@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+api_env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Test results
+test_results/
+coverage/
+
+# Build outputs
+*.pyc
+*.pyo
+*.pyd
+.cache/
+
+# Sensitive
+*.env
+.env.local
+*.key
+*.pem
+credentials.json
+
+# Large result files
+results/
+results_*/
+*.pdf
+*.zip

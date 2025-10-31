@@ -1,0 +1,76 @@
+{
+    "general": {
+        "max_threads": 100,
+        "timeout": 20,
+        "user_agent": "Elite-Web-Hunter/2.0",
+        "output_format": ["json", "html"],
+        "stealth_mode": false,
+        "aggressive_scan": true
+    },
+    "reconnaissance": {
+        "subdomain_wordlist": "payloads/subdomains.txt",
+        "dns_servers": ["8.8.8.8", "1.1.1.1", "208.67.222.222", "9.9.9.9"],
+        "port_scan_top": 2000,
+        "service_detection": true,
+        "screenshot_capture": true,
+        "deep_scan": true,
+        "educational_mode": true
+    },
+    "vulnerability_scanning": {
+        "owasp_top_10": true,
+        "custom_checks": true,
+        "ai_enhanced": true,
+        "payload_fuzzing": true,
+        "deep_scan": true,
+        "educational_payloads": true,
+        "aggressive_testing": true,
+        "comprehensive_analysis": true
+    },
+    "ai_configuration": {
+        "models": {
+            "vulnerability_classifier": "gpt-4-turbo",
+            "exploit_analyzer": "claude-3-opus",
+            "payload_generator": "gemini-pro"
+        },
+        "api_keys": {
+            "openai": "sk-your-openai-key",
+            "anthropic": "sk-ant-your-anthropic-key",
+            "google": "your-google-ai-key"
+        },
+        "confidence_threshold": 0.7,
+        "enhanced_analysis": true
+    },
+    "reporting": {
+        "executive_summary": true,
+        "technical_details": true,
+        "remediation_steps": true,
+        "proof_of_concept": true,
+        "compliance_mapping": ["OWASP", "NIST", "PCI-DSS"],
+        "detailed_findings": true,
+        "risk_matrix": true
+    },
+    "evasion": {
+        "randomize_user_agents": true,
+        "proxy_rotation": false,
+        "rate_limiting": false,
+        "request_delay_min": 0.1,
+        "request_delay_max": 0.5,
+        "concurrent_requests": true
+    },
+    "database": {
+        "type": "sqlite",
+        "path": "database/elite_hunter.db",
+        "backup_enabled": true,
+        "encryption": true,
+        "store_responses": true
+    },
+    "educational_settings": {
+        "target_type": "educational_institution",
+        "specific_payloads": true,
+        "academic_wordlists": true,
+        "lms_detection": true,
+        "student_portal_testing": true,
+        "faculty_system_testing": true,
+        "admin_panel_discovery": true
+    }
+}

@@ -1,0 +1,45 @@
+# Elite Web Hunter Requirements - Core Dependencies Only
+# Advanced AI-Powered Security Testing Framework
+
+# Core Dependencies
+aiohttp>=3.8.0
+aiodns>=3.0.0
+aiofiles>=22.1.0
+
+# Web Technologies
+beautifulsoup4>=4.11.0
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Template Engine
+jinja2>=3.1.0
+
+# DNS and Network
+dnspython>=2.3.0
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Security Libraries
+cryptography>=39.0.0
+
+# Report Generation
+matplotlib>=3.6.0
+reportlab>=4.0.0
+Pillow>=10.0.0
+
+# Enhanced Google Dorking
+httpx>=0.24.0
+fake-useragent>=1.4.0
+python-dotenv>=1.0.0
+lxml>=4.9.0
+
+# Utilities
+python-dateutil>=2.8.0
+colorama>=0.4.6
+tqdm>=4.64.0
+
+# Development (Optional)
+pytest>=7.2.0
+pytest-asyncio>=0.21.0

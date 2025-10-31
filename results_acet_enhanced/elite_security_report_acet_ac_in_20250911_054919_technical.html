@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Technical Security Report - acet.ac.in</title>
+    <style>
+        body { font-family: 'Courier New', monospace; margin: 20px; background: #1e1e1e; color: #d4d4d4; }
+        .header { color: #4ec9b0; border-bottom: 2px solid #4ec9b0; padding-bottom: 10px; }
+        .section { margin: 30px 0; }
+        .vuln-detail { background: #252526; padding: 15px; margin: 10px 0; border-radius: 5px; border-left: 4px solid #007acc; }
+        .critical { border-left-color: #f44747; }
+        .high { border-left-color: #ff8c00; }
+        .medium { border-left-color: #ffcc02; }
+        .code { background: #1e1e1e; padding: 10px; border: 1px solid #464647; border-radius: 3px; font-family: 'Courier New', monospace; }
+        pre { white-space: pre-wrap; word-wrap: break-word; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>═══════════════════════════════════════════════════════════</h1>
+        <h1>        ELITE WEB HUNTER - TECHNICAL REPORT</h1>
+        <h1>═══════════════════════════════════════════════════════════</h1>
+        <p>Target: acet.ac.in | Date: 2025-09-11T05:49:19.144706</p>
+    </div>
+    
+    <div class="section">
+        <h2>🔍 RECONNAISSANCE RESULTS</h2>
+        <p>Subdomains Discovered: 9</p>
+        <p>Live Hosts Identified: 1</p>
+        
+        <h3>Subdomain Enumeration:</h3>
+        <div class="code">
+            
+            moodle.acet.ac.in
+            
+            portal.acet.ac.in
+            
+            mail.acet.ac.in
+            
+            erp.acet.ac.in
+            
+            faculty.acet.ac.in
+            
+            admin.acet.ac.in
+            
+            lms.acet.ac.in
+            
+            www.acet.ac.in
+            
+            student.acet.ac.in
+            
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>⚡ VULNERABILITY DETAILS</h2>
+        
+        
+        <div class="vuln-detail medium">
+            <h3>Security Misconfiguration [MEDIUM]</h3>
+            <p><strong>URL:</strong> http://moodle.acet.ac.in</p>
+            <p><strong>Description:</strong> Missing security headers detected</p>
+            <p><strong>Impact:</strong> Reduced security posture, susceptible to various attacks</p>
+            
+            <p><strong>Remediation:</strong> Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)</p>
+        </div>
+        
+        <div class="vuln-detail low">
+            <h3>Information Disclosure [LOW]</h3>
+            <p><strong>URL:</strong> http://moodle.acet.ac.in/robots.txt</p>
+            <p><strong>Description:</strong> Robots.txt file reveals internal structure</p>
+            <p><strong>Impact:</strong> Information about website structure disclosed</p>
+            
+            <p><strong>Remediation:</strong> Review and sanitize robots.txt content</p>
+        </div>
+        
+        <div class="vuln-detail low">
+            <h3>Information Disclosure [LOW]</h3>
+            <p><strong>URL:</strong> http://moodle.acet.ac.in/robots.txt</p>
+            <p><strong>Description:</strong> Robots.txt file may expose website structure</p>
+            <p><strong>Impact:</strong> Information about website directories disclosed</p>
+            
+            <p><strong>Remediation:</strong> Review and sanitize robots.txt content</p>
+        </div>
+        
+        <div class="vuln-detail medium">
+            <h3>Directory Listing [MEDIUM]</h3>
+            <p><strong>URL:</strong> http://moodle.acet.ac.in/uploads/</p>
+            <p><strong>Description:</strong> Upload directory may be accessible</p>
+            <p><strong>Impact:</strong> Potential access to uploaded student/faculty files</p>
+            
+            <p><strong>Remediation:</strong> Disable directory listing and implement access controls</p>
+        </div>
+        
+        <div class="vuln-detail high">
+            <h3>Backup File Exposure [HIGH]</h3>
+            <p><strong>URL:</strong> http://moodle.acet.ac.in/backup/</p>
+            <p><strong>Description:</strong> Backup directory potentially accessible</p>
+            <p><strong>Impact:</strong> Database backups and sensitive files may be exposed</p>
+            
+            <p><strong>Remediation:</strong> Remove backup files from web-accessible directories</p>
+        </div>
+        
+    </div>
+    
+    <div class="section">
+        <h2>🔧 TECHNICAL RECOMMENDATIONS</h2>
+        <ol>
+            
+        </ol>
+    </div>
+    
+    <div class="section">
+        <h2>📊 DETAILED STATISTICS</h2>
+        <pre>
+Vulnerability Distribution:
+  Critical: 0
+  High:     1
+  Medium:   2
+  Low:      2
+  Info:     0
+
+Coverage:
+  Domains Scanned: 1
+  Services Detected: 4
+  Hosts with Vulnerabilities: 1
+        </pre>
+    </div>
+</body>
+</html>
+        

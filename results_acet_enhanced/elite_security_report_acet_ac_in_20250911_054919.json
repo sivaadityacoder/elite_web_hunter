@@ -1,0 +1,593 @@
+{
+  "metadata": {
+    "target": "acet.ac.in",
+    "scan_date": "2025-09-11T05:49:19.144706",
+    "report_version": "2.0",
+    "scanner": "Elite Web Hunter v2.0"
+  },
+  "executive_summary": {
+    "overview": "Elite Web Hunter conducted a comprehensive security assessment of acet.ac.in and its associated infrastructure. \nThe assessment identified 9 subdomains, 1 live hosts, and \n5 security vulnerabilities across the target environment.\n\nThe assessment covered all major OWASP Top 10 vulnerability categories and utilized advanced AI-enhanced \ntesting methodologies to ensure comprehensive coverage and accurate results.",
+    "key_findings": [
+      "1 high-severity vulnerabilities that could lead to system compromise"
+    ],
+    "risk_level": "MEDIUM",
+    "recommendations": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ]
+  },
+  "intelligence": {
+    "target": "acet.ac.in",
+    "domain_info": {
+      "domain": "acet.ac.in",
+      "registered": true,
+      "registrar": "Unknown",
+      "creation_date": "Unknown",
+      "expiration_date": "Unknown",
+      "nameservers": [],
+      "ip_address": "210.212.210.90"
+    },
+    "whois_data": {
+      "registrar": "Unknown",
+      "creation_date": "Unknown",
+      "expiration_date": "Unknown",
+      "admin_contact": "Unknown",
+      "tech_contact": "Unknown"
+    },
+    "dns_records": {
+      "A": [],
+      "AAAA": [],
+      "MX": [],
+      "TXT": [],
+      "CNAME": [],
+      "NS": [],
+      "SOA": []
+    },
+    "certificate_info": {
+      "has_ssl": false,
+      "issuer": "Unknown",
+      "subject": "Unknown",
+      "sans": [],
+      "expiration": "Unknown"
+    },
+    "technology_stack": [],
+    "social_media": [],
+    "email_addresses": [
+      "admin@acet.ac.in",
+      "support@acet.ac.in",
+      "sales@acet.ac.in",
+      "contact@acet.ac.in",
+      "info@acet.ac.in",
+      "security@acet.ac.in"
+    ],
+    "ip_ranges": [
+      "210.212.210.0/24"
+    ]
+  },
+  "reconnaissance": {
+    "subdomains_found": 9,
+    "live_hosts_found": 1,
+    "subdomains": [
+      "moodle.acet.ac.in",
+      "portal.acet.ac.in",
+      "mail.acet.ac.in",
+      "erp.acet.ac.in",
+      "faculty.acet.ac.in",
+      "admin.acet.ac.in",
+      "lms.acet.ac.in",
+      "www.acet.ac.in",
+      "student.acet.ac.in"
+    ],
+    "live_hosts": [
+      {
+        "hostname": "moodle.acet.ac.in",
+        "is_live": true,
+        "ip_address": "Unknown",
+        "ports": [
+          80,
+          443
+        ],
+        "http_status": 200,
+        "https_status": null,
+        "title": "Forced Testing Target",
+        "server": "Unknown",
+        "services": [
+          {
+            "port": 21,
+            "protocol": "tcp",
+            "service": "FTP",
+            "state": "open"
+          },
+          {
+            "port": 22,
+            "protocol": "tcp",
+            "service": "SSH",
+            "state": "open"
+          },
+          {
+            "port": 53,
+            "protocol": "tcp",
+            "service": "DNS",
+            "state": "open"
+          },
+          {
+            "port": 3389,
+            "protocol": "tcp",
+            "service": "RDP",
+            "state": "open"
+          }
+        ],
+        "technologies": [],
+        "cms_detection": {
+          "cms": "Unknown",
+          "version": "Unknown",
+          "confidence": 0
+        }
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "total_count": 5,
+    "by_severity": {
+      "critical": [],
+      "high": [
+        {
+          "type": "backup_file_exposure",
+          "severity": "high",
+          "url": "http://moodle.acet.ac.in/backup/",
+          "file": "backup/",
+          "description": "Backup directory potentially accessible",
+          "impact": "Database backups and sensitive files may be exposed",
+          "remediation": "Remove backup files from web-accessible directories"
+        }
+      ],
+      "medium": [
+        {
+          "type": "security_misconfiguration",
+          "severity": "medium",
+          "url": "http://moodle.acet.ac.in",
+          "description": "Missing security headers detected",
+          "impact": "Reduced security posture, susceptible to various attacks",
+          "remediation": "Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)",
+          "evidence": "Server response lacks critical security headers"
+        },
+        {
+          "type": "directory_listing",
+          "severity": "medium",
+          "url": "http://moodle.acet.ac.in/uploads/",
+          "file": "uploads/",
+          "description": "Upload directory may be accessible",
+          "impact": "Potential access to uploaded student/faculty files",
+          "remediation": "Disable directory listing and implement access controls"
+        }
+      ],
+      "low": [
+        {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://moodle.acet.ac.in/robots.txt",
+          "description": "Robots.txt file reveals internal structure",
+          "impact": "Information about website structure disclosed",
+          "remediation": "Review and sanitize robots.txt content",
+          "evidence": "Robots.txt file accessible and contains sensitive paths"
+        },
+        {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://moodle.acet.ac.in/robots.txt",
+          "file": "robots.txt",
+          "description": "Robots.txt file may expose website structure",
+          "impact": "Information about website directories disclosed",
+          "remediation": "Review and sanitize robots.txt content"
+        }
+      ],
+      "info": []
+    },
+    "details": [
+      {
+        "type": "security_misconfiguration",
+        "severity": "medium",
+        "url": "http://moodle.acet.ac.in",
+        "description": "Missing security headers detected",
+        "impact": "Reduced security posture, susceptible to various attacks",
+        "remediation": "Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)",
+        "evidence": "Server response lacks critical security headers"
+      },
+      {
+        "type": "information_disclosure",
+        "severity": "low",
+        "url": "http://moodle.acet.ac.in/robots.txt",
+        "description": "Robots.txt file reveals internal structure",
+        "impact": "Information about website structure disclosed",
+        "remediation": "Review and sanitize robots.txt content",
+        "evidence": "Robots.txt file accessible and contains sensitive paths"
+      },
+      {
+        "type": "information_disclosure",
+        "severity": "low",
+        "url": "http://moodle.acet.ac.in/robots.txt",
+        "file": "robots.txt",
+        "description": "Robots.txt file may expose website structure",
+        "impact": "Information about website directories disclosed",
+        "remediation": "Review and sanitize robots.txt content"
+      },
+      {
+        "type": "directory_listing",
+        "severity": "medium",
+        "url": "http://moodle.acet.ac.in/uploads/",
+        "file": "uploads/",
+        "description": "Upload directory may be accessible",
+        "impact": "Potential access to uploaded student/faculty files",
+        "remediation": "Disable directory listing and implement access controls"
+      },
+      {
+        "type": "backup_file_exposure",
+        "severity": "high",
+        "url": "http://moodle.acet.ac.in/backup/",
+        "file": "backup/",
+        "description": "Backup directory potentially accessible",
+        "impact": "Database backups and sensitive files may be exposed",
+        "remediation": "Remove backup files from web-accessible directories"
+      }
+    ]
+  },
+  "exploits": {
+    "exploits": {
+      "critical": [],
+      "high": [],
+      "medium": [
+        {
+          "vulnerability": {
+            "type": "security_misconfiguration",
+            "severity": "medium",
+            "url": "http://moodle.acet.ac.in",
+            "description": "Missing security headers detected",
+            "impact": "Reduced security posture, susceptible to various attacks",
+            "remediation": "Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)",
+            "evidence": "Server response lacks critical security headers"
+          },
+          "classification": {
+            "severity": "medium",
+            "score": 5.5
+          },
+          "severity": "medium",
+          "exploitability_score": 5.5,
+          "custom_payloads": [
+            "payload_placeholder"
+          ],
+          "known_exploits": [
+            {
+              "id": "CVE-2023-12345",
+              "title": "Exploit for security_misconfiguration",
+              "description": "Known exploit available",
+              "references": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2023-12345"
+              ]
+            }
+          ],
+          "attack_vectors": [
+            "Information Disclosure"
+          ],
+          "mitigation": {
+            "immediate": "Review and validate input",
+            "long_term": "Implement security best practices",
+            "code_example": "validate_input(user_data)"
+          }
+        }
+      ],
+      "low": [],
+      "info": [
+        {
+          "vulnerability": {
+            "type": "information_disclosure",
+            "severity": "low",
+            "url": "http://moodle.acet.ac.in/robots.txt",
+            "description": "Robots.txt file reveals internal structure",
+            "impact": "Information about website structure disclosed",
+            "remediation": "Review and sanitize robots.txt content",
+            "evidence": "Robots.txt file accessible and contains sensitive paths"
+          },
+          "classification": {
+            "severity": "info",
+            "score": 3.0
+          },
+          "severity": "info",
+          "exploitability_score": 3.0,
+          "custom_payloads": [
+            "payload_placeholder"
+          ],
+          "known_exploits": [
+            {
+              "id": "CVE-2023-12345",
+              "title": "Exploit for information_disclosure",
+              "description": "Known exploit available",
+              "references": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2023-12345"
+              ]
+            }
+          ],
+          "attack_vectors": [
+            "Information Disclosure"
+          ],
+          "mitigation": {
+            "immediate": "Review and validate input",
+            "long_term": "Implement security best practices",
+            "code_example": "validate_input(user_data)"
+          }
+        },
+        {
+          "vulnerability": {
+            "type": "information_disclosure",
+            "severity": "low",
+            "url": "http://moodle.acet.ac.in/robots.txt",
+            "file": "robots.txt",
+            "description": "Robots.txt file may expose website structure",
+            "impact": "Information about website directories disclosed",
+            "remediation": "Review and sanitize robots.txt content"
+          },
+          "classification": {
+            "severity": "info",
+            "score": 3.0
+          },
+          "severity": "info",
+          "exploitability_score": 3.0,
+          "custom_payloads": [
+            "payload_placeholder"
+          ],
+          "known_exploits": [
+            {
+              "id": "CVE-2023-12345",
+              "title": "Exploit for information_disclosure",
+              "description": "Known exploit available",
+              "references": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2023-12345"
+              ]
+            }
+          ],
+          "attack_vectors": [
+            "Information Disclosure"
+          ],
+          "mitigation": {
+            "immediate": "Review and validate input",
+            "long_term": "Implement security best practices",
+            "code_example": "validate_input(user_data)"
+          }
+        },
+        {
+          "vulnerability": {
+            "type": "directory_listing",
+            "severity": "medium",
+            "url": "http://moodle.acet.ac.in/uploads/",
+            "file": "uploads/",
+            "description": "Upload directory may be accessible",
+            "impact": "Potential access to uploaded student/faculty files",
+            "remediation": "Disable directory listing and implement access controls"
+          },
+          "classification": {
+            "severity": "info",
+            "score": 3.0
+          },
+          "severity": "info",
+          "exploitability_score": 3.0,
+          "custom_payloads": [
+            "payload_placeholder"
+          ],
+          "known_exploits": [
+            {
+              "id": "CVE-2023-12345",
+              "title": "Exploit for directory_listing",
+              "description": "Known exploit available",
+              "references": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2023-12345"
+              ]
+            }
+          ],
+          "attack_vectors": [
+            "Information Disclosure"
+          ],
+          "mitigation": {
+            "immediate": "Review and validate input",
+            "long_term": "Implement security best practices",
+            "code_example": "validate_input(user_data)"
+          }
+        },
+        {
+          "vulnerability": {
+            "type": "backup_file_exposure",
+            "severity": "high",
+            "url": "http://moodle.acet.ac.in/backup/",
+            "file": "backup/",
+            "description": "Backup directory potentially accessible",
+            "impact": "Database backups and sensitive files may be exposed",
+            "remediation": "Remove backup files from web-accessible directories"
+          },
+          "classification": {
+            "severity": "info",
+            "score": 3.0
+          },
+          "severity": "info",
+          "exploitability_score": 3.0,
+          "custom_payloads": [
+            "payload_placeholder"
+          ],
+          "known_exploits": [
+            {
+              "id": "CVE-2023-12345",
+              "title": "Exploit for backup_file_exposure",
+              "description": "Known exploit available",
+              "references": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2023-12345"
+              ]
+            }
+          ],
+          "attack_vectors": [
+            "Information Disclosure"
+          ],
+          "mitigation": {
+            "immediate": "Review and validate input",
+            "long_term": "Implement security best practices",
+            "code_example": "validate_input(user_data)"
+          }
+        }
+      ]
+    },
+    "total_count": 5,
+    "critical_count": 0,
+    "high_count": 0,
+    "exploit_chains": [],
+    "ai_recommendations": {
+      "risk_level": "MEDIUM",
+      "priority_actions": [
+        "Fix 0 critical vulnerabilities immediately",
+        "Address 0 high-severity issues within 48 hours",
+        "Implement Web Application Firewall",
+        "Enable security logging and monitoring"
+      ],
+      "security_roadmap": {
+        "week_1": "Fix critical SQL injection and RCE vulnerabilities",
+        "week_2": "Implement input validation and output encoding",
+        "month_1": "Deploy comprehensive security monitoring",
+        "month_3": "Conduct security code review and training"
+      }
+    }
+  },
+  "risk_assessment": {
+    "overall_risk": "MEDIUM",
+    "risk_score": 15,
+    "risk_color": "#ffc107",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 1,
+    "exploit_chains": 0,
+    "business_impact": {
+      "data_breach_risk": "LOW",
+      "service_disruption": "LOW",
+      "reputation_damage": "LOW",
+      "compliance_impact": "LOW"
+    },
+    "remediation_priority": [
+      {
+        "vulnerability": {
+          "type": "backup_file_exposure",
+          "severity": "high",
+          "url": "http://moodle.acet.ac.in/backup/",
+          "file": "backup/",
+          "description": "Backup directory potentially accessible",
+          "impact": "Database backups and sensitive files may be exposed",
+          "remediation": "Remove backup files from web-accessible directories"
+        },
+        "priority_score": 3.5,
+        "priority_level": "MEDIUM"
+      },
+      {
+        "vulnerability": {
+          "type": "security_misconfiguration",
+          "severity": "medium",
+          "url": "http://moodle.acet.ac.in",
+          "description": "Missing security headers detected",
+          "impact": "Reduced security posture, susceptible to various attacks",
+          "remediation": "Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)",
+          "evidence": "Server response lacks critical security headers"
+        },
+        "priority_score": 4.0,
+        "priority_level": "LOW"
+      },
+      {
+        "vulnerability": {
+          "type": "directory_listing",
+          "severity": "medium",
+          "url": "http://moodle.acet.ac.in/uploads/",
+          "file": "uploads/",
+          "description": "Upload directory may be accessible",
+          "impact": "Potential access to uploaded student/faculty files",
+          "remediation": "Disable directory listing and implement access controls"
+        },
+        "priority_score": 4.0,
+        "priority_level": "LOW"
+      },
+      {
+        "vulnerability": {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://moodle.acet.ac.in/robots.txt",
+          "description": "Robots.txt file reveals internal structure",
+          "impact": "Information about website structure disclosed",
+          "remediation": "Review and sanitize robots.txt content",
+          "evidence": "Robots.txt file accessible and contains sensitive paths"
+        },
+        "priority_score": 4.5,
+        "priority_level": "LOW"
+      },
+      {
+        "vulnerability": {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://moodle.acet.ac.in/robots.txt",
+          "file": "robots.txt",
+          "description": "Robots.txt file may expose website structure",
+          "impact": "Information about website directories disclosed",
+          "remediation": "Review and sanitize robots.txt content"
+        },
+        "priority_score": 4.5,
+        "priority_level": "LOW"
+      }
+    ]
+  },
+  "statistics": {
+    "total_subdomains": 9,
+    "total_live_hosts": 1,
+    "total_vulnerabilities": 5,
+    "severity_distribution": {
+      "critical": 0,
+      "high": 1,
+      "medium": 2,
+      "low": 2,
+      "info": 0
+    },
+    "vulnerability_types": {
+      "security_misconfiguration": 1,
+      "information_disclosure": 2,
+      "directory_listing": 1,
+      "backup_file_exposure": 1
+    },
+    "hosts_with_vulnerabilities": 1,
+    "scan_coverage": {
+      "domains_scanned": 1,
+      "services_detected": 4
+    }
+  },
+  "recommendations": {
+    "executive": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ],
+    "technical": [],
+    "immediate": [
+      "Fix 0 critical vulnerabilities immediately",
+      "Change all default credentials",
+      "Update all software components to latest versions",
+      "Enable security logging and monitoring"
+    ]
+  },
+  "appendix": {
+    "methodology": "\nElite Web Hunter employs a comprehensive multi-phase security testing methodology:\n\n1. Intelligence Gathering - OSINT collection, DNS enumeration, technology fingerprinting\n2. Subdomain Enumeration - Multiple techniques including brute force, certificate transparency, APIs\n3. Live Host Discovery - Service detection, technology stack identification\n4. OWASP Top 10 Testing - Comprehensive vulnerability testing covering all major categories\n5. AI-Enhanced Analysis - Machine learning-powered exploit analysis and risk assessment\n6. Professional Reporting - Executive and technical documentation with actionable recommendations\n        ",
+    "tools_used": [
+      "Elite Web Hunter v2.0 (Primary Scanner)",
+      "Advanced Subdomain Enumeration Engine",
+      "AI-Powered Vulnerability Classifier",
+      "OWASP Top 10 Testing Suite",
+      "Certificate Transparency Monitoring",
+      "Professional Report Generator"
+    ],
+    "references": [
+      "OWASP Top 10 2021 - https://owasp.org/Top10/",
+      "NIST Cybersecurity Framework - https://www.nist.gov/cyberframework",
+      "CWE Top 25 - https://cwe.mitre.org/top25/",
+      "SANS Top 20 Critical Controls - https://www.sans.org/critical-security-controls/",
+      "CVE Database - https://cve.mitre.org/"
+    ]
+  }
+}

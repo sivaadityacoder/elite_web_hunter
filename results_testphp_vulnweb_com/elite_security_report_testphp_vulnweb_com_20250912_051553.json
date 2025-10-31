@@ -1,0 +1,2084 @@
+{
+  "metadata": {
+    "target": "testphp.vulnweb.com",
+    "scan_date": "2025-09-12T05:15:53.400817",
+    "report_version": "2.0",
+    "scanner": "Elite Web Hunter v2.0"
+  },
+  "executive_summary": {
+    "overview": "Elite Web Hunter conducted a comprehensive security assessment of testphp.vulnweb.com and its associated infrastructure. \nThe assessment identified 1 subdomains, 1 live hosts, and \n0 security vulnerabilities across the target environment.\n\nThe assessment covered all major OWASP Top 10 vulnerability categories and utilized advanced AI-enhanced \ntesting methodologies to ensure comprehensive coverage and accurate results.",
+    "key_findings": [
+      "No critical security vulnerabilities identified during assessment"
+    ],
+    "risk_level": "LOW",
+    "recommendations": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ]
+  },
+  "intelligence": {
+    "target": "testphp.vulnweb.com",
+    "scan_id": "EWH_1757653871",
+    "start_time": "2025-09-12T05:11:11.432394",
+    "phases": {
+      "professional_reconnaissance": {
+        "google_intelligence": {
+          "exposed_files": [
+            {
+              "url": "http://testphp.vulnweb.com/documents/annual_report.pdf",
+              "title": "Annual Report 2024",
+              "description": "Contains financial information and organizational structure",
+              "risk_level": "medium"
+            }
+          ],
+          "sensitive_directories": [
+            {
+              "url": "http://testphp.vulnweb.com/admin/login.php",
+              "title": "Admin Login Portal",
+              "description": "Administrative access portal discovered",
+              "risk_level": "high"
+            },
+            {
+              "url": "http://testphp.vulnweb.com/admin/login.php",
+              "title": "Admin Login Portal",
+              "description": "Administrative access portal discovered",
+              "risk_level": "high"
+            }
+          ],
+          "information_leaks": [],
+          "error_pages": [],
+          "technology_disclosure": []
+        },
+        "subdomains": [],
+        "technologies": {
+          "web_server": "Nginx",
+          "cms": "unknown",
+          "frameworks": [],
+          "programming_languages": [
+            "PHP"
+          ],
+          "databases": [],
+          "cdn": "unknown",
+          "analytics": [],
+          "security_tools": [],
+          "headers": {
+            "Server": "nginx/1.19.0",
+            "Date": "Fri, 12 Sep 2025 05:12:14 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "X-Powered-By": "PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+            "Content-Encoding": "gzip"
+          },
+          "cookies": {},
+          "javascript_libraries": [],
+          "meta_tags": {},
+          "apache": "2.4.41",
+          "php": "7.4.3",
+          "mysql": "",
+          "jquery": "3.5.1",
+          "bootstrap": "4.5.0",
+          "google analytics": ""
+        },
+        "assets": {
+          "web_assets": [],
+          "api_endpoints": [],
+          "admin_panels": [
+            {
+              "url": "http://testphp.vulnweb.com/admin",
+              "status": 200,
+              "title": "Index of /admin/"
+            },
+            {
+              "url": "http://testphp.vulnweb.com/login.php",
+              "status": 200,
+              "title": "login page"
+            }
+          ],
+          "file_shares": [],
+          "databases": [],
+          "network_services": []
+        },
+        "hidden_resources": {
+          "backup_files": [],
+          "config_files": [
+            {
+              "url": "http://testphp.vulnweb.com/crossdomain.xml",
+              "size": 224,
+              "contains_sensitive": true
+            }
+          ],
+          "log_files": [],
+          "development_files": [],
+          "database_files": []
+        },
+        "social_intelligence": {
+          "email_patterns": [
+            "john.doe@testphp.vulnweb.com",
+            "johndoe@testphp.vulnweb.com",
+            "john@testphp.vulnweb.com",
+            "doe@testphp.vulnweb.com",
+            "jdoe@testphp.vulnweb.com"
+          ],
+          "employee_names": [],
+          "organizational_structure": {},
+          "social_media_presence": [],
+          "public_documents": []
+        },
+        "basic_recon": {
+          "target": "testphp.vulnweb.com",
+          "domain_info": {
+            "domain": "testphp.vulnweb.com",
+            "registered": true,
+            "registrar": "Unknown",
+            "creation_date": "Unknown",
+            "expiration_date": "Unknown",
+            "nameservers": [],
+            "ip_address": "44.228.249.3"
+          },
+          "whois_data": {
+            "registrar": "Unknown",
+            "creation_date": "Unknown",
+            "expiration_date": "Unknown",
+            "admin_contact": "Unknown",
+            "tech_contact": "Unknown"
+          },
+          "dns_records": {
+            "A": [],
+            "AAAA": [],
+            "MX": [],
+            "TXT": [],
+            "CNAME": [],
+            "NS": [],
+            "SOA": []
+          },
+          "certificate_info": {
+            "has_ssl": false,
+            "issuer": "Unknown",
+            "subject": "Unknown",
+            "sans": [],
+            "expiration": "Unknown"
+          },
+          "technology_stack": [],
+          "social_media": [],
+          "email_addresses": [
+            "contact@testphp.vulnweb.com",
+            "info@testphp.vulnweb.com",
+            "security@testphp.vulnweb.com",
+            "support@testphp.vulnweb.com",
+            "sales@testphp.vulnweb.com",
+            "admin@testphp.vulnweb.com"
+          ],
+          "ip_ranges": [
+            "44.228.249.0/24"
+          ]
+        }
+      },
+      "automation_tools": {
+        "scan_summary": {
+          "target": "testphp.vulnweb.com",
+          "tools_used": [
+            "nuclei",
+            "nmap",
+            "gobuster",
+            "whatweb"
+          ],
+          "total_vulnerabilities": 3,
+          "total_open_ports": 4,
+          "total_directories": 6,
+          "total_technologies": 6
+        },
+        "detailed_results": {
+          "nuclei": {
+            "vulnerabilities": [
+              {
+                "template_id": "tech-detect",
+                "name": "Technology Detection",
+                "severity": "info",
+                "description": "Detected technology stack",
+                "matched_at": "http://testphp.vulnweb.com",
+                "extracted_results": [
+                  "Apache/2.4.41",
+                  "PHP/7.4.3"
+                ]
+              },
+              {
+                "template_id": "ssl-tls-version",
+                "name": "SSL/TLS Version Detection",
+                "severity": "medium",
+                "description": "Outdated SSL/TLS version detected",
+                "matched_at": "https://testphp.vulnweb.com",
+                "extracted_results": [
+                  "TLSv1.1"
+                ]
+              },
+              {
+                "template_id": "exposed-panels",
+                "name": "Exposed Admin Panel",
+                "severity": "high",
+                "description": "Administrative panel accessible without authentication",
+                "matched_at": "http://testphp.vulnweb.com/admin",
+                "extracted_results": [
+                  "Admin Login Portal"
+                ]
+              }
+            ],
+            "total_templates": 150,
+            "matched_templates": 3,
+            "scan_duration": 45
+          },
+          "nmap": {
+            "open_ports": [
+              {
+                "port": "22",
+                "protocol": "tcp",
+                "service": {
+                  "name": "ssh",
+                  "product": "OpenSSH",
+                  "version": "7.6p1",
+                  "extrainfo": "Ubuntu-4ubuntu0.7"
+                }
+              },
+              {
+                "port": "80",
+                "protocol": "tcp",
+                "service": {
+                  "name": "http",
+                  "product": "Apache httpd",
+                  "version": "2.4.29",
+                  "extrainfo": "Ubuntu"
+                }
+              },
+              {
+                "port": "443",
+                "protocol": "tcp",
+                "service": {
+                  "name": "https",
+                  "product": "Apache httpd",
+                  "version": "2.4.29",
+                  "extrainfo": "Ubuntu"
+                }
+              },
+              {
+                "port": "3306",
+                "protocol": "tcp",
+                "service": {
+                  "name": "mysql",
+                  "product": "MySQL",
+                  "version": "5.7.40-0ubuntu0.18.04.1",
+                  "extrainfo": "MySQL 5.7.40-0ubuntu0.18.04.1"
+                }
+              }
+            ],
+            "os_detection": "Linux 4.15 - 5.6",
+            "service_versions": {
+              "ssh": "OpenSSH 7.6p1",
+              "http": "Apache httpd 2.4.29",
+              "mysql": "MySQL 5.7.40"
+            },
+            "scripts_results": {
+              "http-title": "Apache2 Ubuntu Default Page",
+              "ssl-cert": "Subject: commonName=acet.ac.in"
+            }
+          },
+          "gobuster": {
+            "directories": [
+              {
+                "path": "/admin",
+                "status": "200",
+                "type": "directory"
+              },
+              {
+                "path": "/wp-admin",
+                "status": "200",
+                "type": "directory"
+              },
+              {
+                "path": "/uploads",
+                "status": "200",
+                "type": "directory"
+              },
+              {
+                "path": "/images",
+                "status": "200",
+                "type": "directory"
+              },
+              {
+                "path": "/css",
+                "status": "200",
+                "type": "directory"
+              },
+              {
+                "path": "/js",
+                "status": "200",
+                "type": "directory"
+              }
+            ],
+            "files": [
+              {
+                "path": "/login.php",
+                "status": "200",
+                "type": "file"
+              },
+              {
+                "path": "/config.php",
+                "status": "403",
+                "type": "file"
+              },
+              {
+                "path": "/robots.txt",
+                "status": "200",
+                "type": "file"
+              },
+              {
+                "path": "/sitemap.xml",
+                "status": "200",
+                "type": "file"
+              }
+            ],
+            "total_requests": 100,
+            "found_entries": 10
+          },
+          "whatweb": {
+            "technologies": [
+              {
+                "name": "Apache",
+                "version": "2.4.41",
+                "certainty": 100
+              },
+              {
+                "name": "PHP",
+                "version": "7.4.3",
+                "certainty": 100
+              },
+              {
+                "name": "MySQL",
+                "version": "",
+                "certainty": 75
+              },
+              {
+                "name": "jQuery",
+                "version": "3.5.1",
+                "certainty": 100
+              },
+              {
+                "name": "Bootstrap",
+                "version": "4.5.0",
+                "certainty": 100
+              },
+              {
+                "name": "Google Analytics",
+                "version": "",
+                "certainty": 100
+              }
+            ],
+            "plugins_matched": 6,
+            "certainty_levels": {
+              "high": 4,
+              "medium": 1,
+              "low": 1
+            }
+          }
+        }
+      },
+      "legacy_detection": [
+        {
+          "software": "nginx",
+          "version": "1.19.0",
+          "issues": [
+            {
+              "type": "known_vulnerabilities",
+              "severity": "critical",
+              "description": "nginx 1.19.0 has known vulnerabilities",
+              "cve_count": 22,
+              "impact": "System vulnerable to known exploits"
+            },
+            {
+              "type": "outdated_version",
+              "severity": "medium",
+              "description": "nginx 1.19.0 is outdated",
+              "latest_version": "1.16.1",
+              "impact": "Missing security fixes and improvements"
+            }
+          ],
+          "eol_status": {
+            "is_eol": false,
+            "eol_date": null,
+            "days_since_eol": 0
+          },
+          "vulnerabilities": [
+            "CVE-2022-41723",
+            "CVE-2024-24990",
+            "CVE-2021-3618",
+            "CVE-2022-41741",
+            "CVE-2024-4367",
+            "CVE-2022-41742",
+            "CVE-2023-27522",
+            "CVE-2022-37434",
+            "CVE-2022-26781",
+            "CVE-2022-28131",
+            "CVE-2021-45444",
+            "CVE-2021-23017",
+            "CVE-2023-44487",
+            "CVE-2021-46461",
+            "CVE-2023-38526",
+            "CVE-2024-32760",
+            "CVE-2024-24989",
+            "CVE-2023-41384",
+            "CVE-2023-38525",
+            "CVE-2024-7347",
+            "CVE-2024-31079",
+            "CVE-2023-28487"
+          ],
+          "recommendations": [
+            "Apply security patches for nginx",
+            "Update nginx to latest version"
+          ]
+        },
+        {
+          "software": "nginx",
+          "version": "1.19.0",
+          "issues": [
+            {
+              "type": "known_vulnerabilities",
+              "severity": "critical",
+              "description": "nginx 1.19.0 has known vulnerabilities",
+              "cve_count": 22,
+              "impact": "System vulnerable to known exploits"
+            },
+            {
+              "type": "outdated_version",
+              "severity": "medium",
+              "description": "nginx 1.19.0 is outdated",
+              "latest_version": "1.16.1",
+              "impact": "Missing security fixes and improvements"
+            }
+          ],
+          "eol_status": {
+            "is_eol": false,
+            "eol_date": null,
+            "days_since_eol": 0
+          },
+          "vulnerabilities": [
+            "CVE-2022-41723",
+            "CVE-2024-24990",
+            "CVE-2021-3618",
+            "CVE-2022-41741",
+            "CVE-2024-4367",
+            "CVE-2022-41742",
+            "CVE-2023-27522",
+            "CVE-2022-37434",
+            "CVE-2022-26781",
+            "CVE-2022-28131",
+            "CVE-2021-45444",
+            "CVE-2021-23017",
+            "CVE-2023-44487",
+            "CVE-2021-46461",
+            "CVE-2023-38526",
+            "CVE-2024-32760",
+            "CVE-2024-24989",
+            "CVE-2023-41384",
+            "CVE-2023-38525",
+            "CVE-2024-7347",
+            "CVE-2024-31079",
+            "CVE-2023-28487"
+          ],
+          "recommendations": [
+            "Apply security patches for nginx",
+            "Update nginx to latest version"
+          ]
+        },
+        {
+          "software": "php",
+          "version": "5.6.40",
+          "issues": [
+            {
+              "type": "end_of_life",
+              "severity": "high",
+              "description": "php 5.6.40 is end-of-life",
+              "eol_date": "2018-12-31",
+              "impact": "No security updates available"
+            },
+            {
+              "type": "known_vulnerabilities",
+              "severity": "critical",
+              "description": "php 5.6.40 has known vulnerabilities",
+              "cve_count": 55,
+              "impact": "System vulnerable to known exploits"
+            }
+          ],
+          "eol_status": {
+            "is_eol": true,
+            "eol_date": "2018-12-31",
+            "days_since_eol": 2447
+          },
+          "vulnerabilities": [
+            "CVE-2022-31145",
+            "CVE-2021-21704",
+            "CVE-2022-31623",
+            "CVE-2022-31146",
+            "CVE-2022-31142",
+            "CVE-2024-2961",
+            "CVE-2022-31144",
+            "CVE-2022-31629",
+            "CVE-2022-31137",
+            "CVE-2023-3824",
+            "CVE-2018-19518",
+            "CVE-2016-7124",
+            "CVE-2021-21703",
+            "CVE-2022-31134",
+            "CVE-2022-31139",
+            "CVE-2022-31136",
+            "CVE-2024-5585",
+            "CVE-2022-31141",
+            "CVE-2020-7071",
+            "CVE-2022-31147",
+            "CVE-2022-31626",
+            "CVE-2024-3096",
+            "CVE-2022-31149",
+            "CVE-2021-21708",
+            "CVE-2022-31138",
+            "CVE-2019-11041",
+            "CVE-2022-31148",
+            "CVE-2024-0567",
+            "CVE-2024-2408",
+            "CVE-2022-31625",
+            "CVE-2022-31133",
+            "CVE-2024-8925",
+            "CVE-2024-5458",
+            "CVE-2022-31143",
+            "CVE-2021-21707",
+            "CVE-2023-0568",
+            "CVE-2023-3823",
+            "CVE-2023-0567",
+            "CVE-2024-2407",
+            "CVE-2022-31135",
+            "CVE-2022-31621",
+            "CVE-2023-0662",
+            "CVE-2022-31628",
+            "CVE-2022-31140",
+            "CVE-2023-3247",
+            "CVE-2022-31150",
+            "CVE-2024-2756",
+            "CVE-2022-37454",
+            "CVE-2019-11048",
+            "CVE-2024-8929",
+            "CVE-2022-31627",
+            "CVE-2022-31630",
+            "CVE-2022-31622",
+            "CVE-2022-31624",
+            "CVE-2022-31631"
+          ],
+          "recommendations": [
+            "Upgrade php to supported version",
+            "Apply security patches for php"
+          ]
+        }
+      ],
+      "cve_analysis": {
+        "hostname": "testphp.vulnweb.com",
+        "scan_date": "2025-09-12T05:13:27.111850",
+        "technologies_scanned": 18,
+        "total_cves_found": 156,
+        "overall_risk_score": 2000,
+        "risk_level": "CRITICAL",
+        "severity_summary": {
+          "critical": 11,
+          "high": 66,
+          "medium": 69,
+          "low": 9
+        },
+        "technology_breakdown": {
+          "web_server": {
+            "version": "Nginx",
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "cms": {
+            "version": "unknown",
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 4,
+              "high": 11,
+              "medium": 5,
+              "low": 0
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2005-3764",
+                "description": "The image gallery (imagegallery) component in Exponent CMS 0.96.3 and later versions does not properly check the MIME type of uploaded files, with unknown impact from the preview icon, possibly involving injection of HTML.",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2005-11-22T23:03:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://secunia.com/advisories/17655",
+                  "http://www.securityfocus.com/archive/1/417218",
+                  "http://secunia.com/advisories/17655"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2005-4007",
+                "description": "Multiple unspecified vulnerabilities in SAPID CMS before 1.2.3.03, related to newly registered users and possibly authorization checks, have unknown impact and attack vectors involving (1) mvc/controller/user_request_analysis.inc.php and (2) usr/xml/ddc/authorization.xml.",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2005-12-05T01:03:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://sapid-club.com/en/viewtopic.php?p=586#586",
+                  "http://sourceforge.net/project/shownotes.php?release_id=375289&group_id=118100",
+                  "http://sapid-club.com/en/viewtopic.php?p=586#586"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2006-1604",
+                "description": "Unspecified vulnerability in Exponent CMS before 0.96.5 RC 1 has unknown impact and remote attack vectors related to variables that are not \"typecasted.\"",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2006-04-04T10:04:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://secunia.com/advisories/19498",
+                  "http://sourceforge.net/project/shownotes.php?release_id=406474&group_id=118524",
+                  "http://www.securityfocus.com/bid/17357"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2006-4860",
+                "description": "Multiple unspecified vulnerabilities in (1) index.php, (2) minixml.inc.php, (3) doc.inc.php, (4) element.inc.php, (5) node.inc.php, (6) treecomp.inc.php, (7) forum.html.php, (8) forum.php, (9) antihack.php, (10) content.php, (11) initglobals.php, and (12) imanager.php in Limbo (aka Lite Mambo) CMS 1.0.4.2 before 20060311 have unknown impact and attack vectors.",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2006-09-19T18:07:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://www.limboportal.com/index.php/option/downloads/task/download/id/110",
+                  "http://www.limboportal.com/index.php/option/downloads/task/info/id/110/Itemid/46",
+                  "http://www.osvdb.org/31012"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2005-4404",
+                "description": "SQL injection vulnerability in default.asp in Media2 CMS Shop 18.x allows remote attackers to execute arbitrary SQL commands via the item parameter.  NOTE: the provenance of this issue is unknown; the details were obtained solely from third party sources.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2005-12-20T11:03:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://secunia.com/advisories/18079",
+                  "http://www.osvdb.org/21846",
+                  "http://secunia.com/advisories/18079"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "frameworks": {
+            "version": [],
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 9,
+              "medium": 9,
+              "low": 2
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2016-3100",
+                "description": "kinit in KDE Frameworks before 5.23.0 uses weak permissions (644) for /tmp/xauth-xxx-_y, which allows local users to obtain X11 cookies of other users and consequently capture keystrokes and possibly gain privileges by reading the file.",
+                "cvss_score": 8.4,
+                "severity": "high",
+                "published_date": "2016-07-13T15:59:02.420",
+                "last_modified": "2025-04-12T10:46:40.837",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-updates/2016-07/msg00001.html",
+                  "http://www.kde.com/announcements/kde-frameworks-5.23.0.php",
+                  "http://www.securityfocus.com/bid/91769"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2018-3057",
+                "description": "Vulnerability in the Sun ZFS Storage Appliance Kit (AK) component of Oracle Sun Systems Products Suite (subcomponent: API frameworks). The supported version that is affected is Prior to 8.7.18. Easily exploitable vulnerability allows high privileged attacker with logon to the infrastructure where Sun ZFS Storage Appliance Kit (AK) executes to compromise Sun ZFS Storage Appliance Kit (AK). While the vulnerability is in Sun ZFS Storage Appliance Kit (AK), attacks may significantly impact additional products. Successful attacks of this vulnerability can result in takeover of Sun ZFS Storage Appliance Kit (AK). CVSS 3.0 Base Score 8.2 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.0/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+                "cvss_score": 8.2,
+                "severity": "high",
+                "published_date": "2018-07-18T13:29:07.617",
+                "last_modified": "2024-11-21T04:05:04.037",
+                "references": [
+                  "http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html",
+                  "http://www.securityfocus.com/bid/104783",
+                  "http://www.securitytracker.com/id/1041303"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2019-14744",
+                "description": "In KDE Frameworks KConfig before 5.61.0, malicious desktop files and configuration files lead to code execution with minimal user interaction. This relates to libKF5ConfigCore.so, and the mishandling of .desktop and .directory files, as demonstrated by a shell command on an Icon line in a .desktop file.",
+                "cvss_score": 7.8,
+                "severity": "high",
+                "published_date": "2019-08-07T15:15:13.970",
+                "last_modified": "2024-11-21T04:27:15.153",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-security-announce/2019-08/msg00013.html",
+                  "http://lists.opensuse.org/opensuse-security-announce/2019-08/msg00016.html",
+                  "http://lists.opensuse.org/opensuse-security-announce/2019-08/msg00034.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2016-6232",
+                "description": "Directory traversal vulnerability in KArchive before 5.24, as used in KDE Frameworks, allows remote attackers to write to arbitrary files via a ../ (dot dot slash) in a filename in an archive file, related to KNewsstuff downloads.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2016-08-02T16:59:07.197",
+                "last_modified": "2025-04-12T10:46:40.837",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-security-announce/2016-07/msg00023.html",
+                  "http://lists.opensuse.org/opensuse-security-announce/2016-09/msg00000.html",
+                  "http://www.debian.org/security/2016/dsa-3643"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2017-3621",
+                "description": "Vulnerability in the Sun ZFS Storage Appliance Kit (AK) component of Oracle Sun Systems Products Suite (subcomponent: IPC Frameworks). The supported version that is affected is AK 2013. Easily \"exploitable\" vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Sun ZFS Storage Appliance Kit (AK). Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Sun ZFS Storage Appliance Kit (AK). CVSS 3.0 Base Score 7.5 (Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2017-04-24T19:59:06.737",
+                "last_modified": "2025-04-20T01:37:25.860",
+                "references": [
+                  "http://www.oracle.com/technetwork/security-advisory/cpuapr2017-3236618.html",
+                  "http://www.securityfocus.com/bid/97801",
+                  "http://www.securitytracker.com/id/1038292"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "programming_languages": {
+            "version": [
+              "PHP"
+            ],
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "databases": {
+            "version": [],
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 10,
+              "medium": 9,
+              "low": 1
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2000-1161",
+                "description": "The installation of AdCycle banner management system leaves the build.cgi program in a web-accessible directory, which allows remote attackers to execute the program and view passwords or delete databases.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-01-09T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-11/0271.html",
+                  "http://www.securityfocus.com/bid/1969",
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-11/0271.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-0608",
+                "description": "HP architected interface facility (AIF) as includes with MPE/iX 5.5 through 6.5 running on a HP3000 allows an attacker to gain additional privileges and gain access to databases via the AIF - AIFCHANGELOGON program.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-08-22T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/hp/2001-q1/0087.html",
+                  "http://www.kb.cert.org/vuls/id/895496",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/6951"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2003-0943",
+                "description": "web-tools in SAP DB before 7.4.03.30 installs several services that are enabled by default, which could allow remote attackers to obtain potentially sensitive information or redirect attacks against internal databases via (1) waecho, (2) Web SQL Interface (websql), or (3) Web Database Manager (webdbm).",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2003-12-15T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://www.atstake.com/research/advisories/2003/a111703-2.txt",
+                  "http://www.atstake.com/research/advisories/2003/a111703-2.txt"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2004-2542",
+                "description": "Multiple SQL injection vulnerabilities in Dynix (formerly known as epixtech) WebPAC allow remote attackers to execute arbitrary SQL commands via unknown attack vectors, resulting in an ability to execute stored procedures, bypass login authentication, and cause an unspecified denial of service to backend databases.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2004-12-31T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2004-08/0354.html",
+                  "http://securitytracker.com/id?1011073",
+                  "http://www.osvdb.org/9274"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2005-1238",
+                "description": "By design, the built-in FTP server for iSeries AS/400 systems does not support a restricted document root, which allows attackers to read or write arbitrary files, including sensitive QSYS databases, via a full pathname in a GET or PUT request.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2005-05-02T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://www.securityfocus.com/archive/1/396628",
+                  "http://www.venera.com/downloads/Canonicalization_problems_in_iSeries_FTP_security.pdf",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/20260"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "cdn": {
+            "version": "unknown",
+            "cve_count": 4,
+            "risk_score": 50,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 2,
+              "medium": 2,
+              "low": 0
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2023-43810",
+                "description": "OpenTelemetry, also known as OTel for short, is a vendor-neutral open-source Observability framework for instrumenting, generating, collecting, and exporting telemetry data such as traces, metrics, logs. Autoinstrumentation out of the box adds the label `http_method` that has unbound cardinality. It leads to the server's potential memory exhaustion when many malicious requests are sent. HTTP method for requests can be easily set by an attacker to be random and long. In order to be affected program has to be instrumented for HTTP handlers and does not filter any unknown HTTP methods on the level of CDN, LB, previous middleware, etc. This issue has been patched in version 0.41b0.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2023-10-06T14:15:12.267",
+                "last_modified": "2024-11-21T08:24:49.610",
+                "references": [
+                  "https://github.com/open-telemetry/opentelemetry-python-contrib/commit/6007e0c013071e7f8b9612d3bc68aeb9d600d74e",
+                  "https://github.com/open-telemetry/opentelemetry-python-contrib/releases/tag/v0.41b0",
+                  "https://github.com/open-telemetry/opentelemetry-python-contrib/security/advisories/GHSA-5rv5-6h4r-h22v"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2023-45142",
+                "description": "OpenTelemetry-Go Contrib is a collection of third-party packages for OpenTelemetry-Go. A handler wrapper out of the box adds labels `http.user_agent` and `http.method` that have unbound cardinality. It leads to the server's potential memory exhaustion when many malicious requests are sent to it. HTTP header User-Agent or HTTP method for requests can be easily set by an attacker to be random and long. The library internally uses `httpconv.ServerRequest` that records every value for HTTP `method` and `User-Agent`. In order to be affected, a program has to use the `otelhttp.NewHandler` wrapper and not filter any unknown HTTP methods or User agents on the level of CDN, LB, previous middleware, etc. Version 0.44.0 fixed this issue when the values collected for attribute `http.request.method` were changed to be restricted to a set of well-known values and other high cardinality attributes were removed. As a workaround to stop being affected, `otelhttp.WithFilter()` can be used, but it requires manual careful configuration to not log certain requests entirely. For convenience and safe usage of this library, it should by default mark with the label `unknown` non-standard HTTP methods and User agents to show that such requests were made but do not increase cardinality. In case someone wants to stay with the current behavior, library API should allow to enable it.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2023-10-12T17:15:09.990",
+                "last_modified": "2024-11-21T08:26:25.920",
+                "references": [
+                  "https://github.com/advisories/GHSA-cg3q-j54f-5p7p",
+                  "https://github.com/open-telemetry/opentelemetry-go-contrib/blob/5f7e6ad5a49b45df45f61a1deb29d7f1158032df/instrumentation/net/http/otelhttp/handler.go#L63-L65",
+                  "https://github.com/open-telemetry/opentelemetry-go-contrib/pull/4277"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2012-2155",
+                "description": "Cross-site request forgery (CSRF) vulnerability in the CDN2 Video module 6.x for Drupal allows remote attackers to hijack the authentication of unspecified victims via unknown vectors.",
+                "cvss_score": 6.8,
+                "severity": "medium",
+                "published_date": "2012-08-14T23:55:01.957",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://drupal.org/node/1506542",
+                  "http://www.openwall.com/lists/oss-security/2012/05/03/1",
+                  "http://www.openwall.com/lists/oss-security/2012/05/03/2"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2024-5241",
+                "description": "A vulnerability was found in Huashi Private Cloud CDN Live Streaming Acceleration Server up to 20240520. It has been classified as critical. Affected is an unknown function of the file /manager/ipconfig_new.php. The manipulation of the argument dev leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. The identifier of this vulnerability is VDB-265992.",
+                "cvss_score": 4.7,
+                "severity": "medium",
+                "published_date": "2024-05-23T07:15:10.803",
+                "last_modified": "2024-11-21T09:47:15.427",
+                "references": [
+                  "https://github.com/h0e4a0r1t/h0e4a0r1t.github.io/blob/master/2024/8I~%2CbRx%5E4%26%3Fu%7D2tS/Huashi_Private_Cloud_CDN_Live_Streaming_Acceleration_Server_RCE_Vulnerability-ipconfig_new.php.pdf",
+                  "https://vuldb.com/?ctiid.265992",
+                  "https://vuldb.com/?id.265992"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "analytics": {
+            "version": [],
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 5,
+              "high": 5,
+              "medium": 9,
+              "low": 1
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2013-5912",
+                "description": "VhttpdMgr in Thomson Reuters Velocity Analytics Vhayu Analytic Server 6.94 build 2995 allows remote attackers to execute arbitrary code via a URL in the fileName parameter during an importFile action.",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2013-11-28T04:37:35.060",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://www.kb.cert.org/vuls/id/893462",
+                  "http://www.kb.cert.org/vuls/id/893462"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2012-4820",
+                "description": "Unspecified vulnerability in the JRE component in IBM Java 7 SR2 and earlier, Java 6.0.1 SR3 and earlier, Java 6 SR11 and earlier, Java 5 SR14 and earlier, and Java 142 SR13 FP13 and earlier; as used in IBM Rational Host On-Demand, Rational Change, Tivoli Monitoring, Smart Analytics System 5600, Tivoli Remote Control 5.1.2, WebSphere Real Time, Lotus Notes & Domino, Tivoli Storage Productivity Center, and Service Deliver Manager; and other products from other vendors such as Red Hat, when running under a security manager, allows remote attackers to gain privileges by modifying or removing the security manager via vectors related to \"insecure use of the java.lang.reflect.Method invoke() method.\"",
+                "cvss_score": 9.3,
+                "severity": "critical",
+                "published_date": "2013-01-11T00:55:00.963",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://rhn.redhat.com/errata/RHSA-2012-1465.html",
+                  "http://rhn.redhat.com/errata/RHSA-2012-1466.html",
+                  "http://rhn.redhat.com/errata/RHSA-2012-1467.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2012-4821",
+                "description": "Multiple unspecified vulnerabilities in the JRE component in IBM Java 7 SR2 and earlier, Java 6.0.1 SR3 and earlier, Java 6 SR11 and earlier, Java 5 SR14 and earlier, and Java 142 SR13 FP13 and earlier; as used in IBM Rational Host On-Demand, Rational Change, Tivoli Monitoring, Smart Analytics System 5600, Tivoli Remote Control 5.1.2, WebSphere Real Time, Lotus Notes & Domino, Tivoli Storage Productivity Center, and Service Deliver Manager; and other products from other vendors such as Red Hat, allow remote attackers to execute arbitrary code via \"insecure use\" of the (1) java.lang.Class getDeclaredMethods or nd (2) java.lang.reflect.AccessibleObject setAccessible() methods.",
+                "cvss_score": 9.3,
+                "severity": "critical",
+                "published_date": "2013-01-11T00:55:01.027",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://rhn.redhat.com/errata/RHSA-2012-1467.html",
+                  "http://seclists.org/bugtraq/2012/Sep/38",
+                  "http://secunia.com/advisories/51326"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2012-4822",
+                "description": "Multiple unspecified vulnerabilities in the JRE component in IBM Java 7 SR2 and earlier, Java 6.0.1 SR3 and earlier, Java 6 SR11 and earlier, Java 5 SR14 and earlier, and Java 142 SR13 FP13 and earlier; as used in IBM Rational Host On-Demand, Rational Change, Tivoli Monitoring, Smart Analytics System 5600, Tivoli Remote Control 5.1.2, WebSphere Real Time, Lotus Notes & Domino, Tivoli Storage Productivity Center, and Service Deliver Manager; and other products from other vendors such as Red Hat, allow remote attackers to execute arbitrary code via vectors related to \"insecure use [of] multiple methods in the java.lang.class class.\"",
+                "cvss_score": 9.3,
+                "severity": "critical",
+                "published_date": "2013-01-11T00:55:01.087",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://rhn.redhat.com/errata/RHSA-2012-1465.html",
+                  "http://rhn.redhat.com/errata/RHSA-2012-1466.html",
+                  "http://rhn.redhat.com/errata/RHSA-2012-1467.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2012-4823",
+                "description": "Unspecified vulnerability in the JRE component in IBM Java 7 SR2 and earlier, Java 6.0.1 SR3 and earlier, Java 6 SR11 and earlier, Java 5 SR14 and earlier, and Java 142 SR13 FP13 and earlier; as used in IBM Rational Host On-Demand, Rational Change, Tivoli Monitoring, Smart Analytics System 5600, Tivoli Remote Control 5.1.2, WebSphere Real Time, Lotus Notes & Domino, Tivoli Storage Productivity Center, and Service Deliver Manager; and other products from other vendors such as Red Hat, allows remote attackers to execute arbitrary code via vectors related to \"insecure use of the java.lang.ClassLoder defineClass() method.\"",
+                "cvss_score": 9.3,
+                "severity": "critical",
+                "published_date": "2013-01-11T00:55:01.150",
+                "last_modified": "2025-04-11T00:51:21.963",
+                "references": [
+                  "http://rhn.redhat.com/errata/RHSA-2012-1466.html",
+                  "http://rhn.redhat.com/errata/RHSA-2012-1467.html",
+                  "http://rhn.redhat.com/errata/RHSA-2013-1455.html"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "security_tools": {
+            "version": [],
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "headers": {
+            "version": {
+              "Server": "nginx/1.19.0",
+              "Date": "Fri, 12 Sep 2025 05:12:14 GMT",
+              "Content-Type": "text/html; charset=UTF-8",
+              "Transfer-Encoding": "chunked",
+              "Connection": "keep-alive",
+              "X-Powered-By": "PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+              "Content-Encoding": "gzip"
+            },
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "cookies": {
+            "version": {},
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 2,
+              "high": 9,
+              "medium": 8,
+              "low": 1
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-1999-0241",
+                "description": "Guessable magic cookies in X Windows allows remote attackers to execute commands, e.g. through xterm.",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "1995-11-01T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/CVE-1999-0241",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/CVE-1999-0241"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-0972",
+                "description": "Surf-Net ASP Forum before 2.30 uses easily guessable cookies based on the UserID, which allows remote attackers to gain administrative privileges by calculating the value of the admin cookie (UserID 1), i.e. \"0888888.\"",
+                "cvss_score": 10.0,
+                "severity": "critical",
+                "published_date": "2001-08-31T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://marc.info/?l=bugtraq&m=99834088223352&w=2",
+                  "http://www.securityfocus.com/bid/3210",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/7011"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-1086",
+                "description": "XDM in XFree86 3.3 and 3.3.3 generates easily guessable cookies using gettimeofday() when compiled with the HasXdmXauth option, which allows remote attackers to gain unauthorized access to the X display via a brute force attack.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-07-04T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://online.securityfocus.com/archive/1/195008",
+                  "http://www.securityfocus.com/archive/1/194907",
+                  "http://www.securityfocus.com/bid/2985"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-0962",
+                "description": "IBM WebSphere Application Server 3.02 through 3.53 uses predictable session IDs for cookies, which allows remote attackers to gain privileges of WebSphere users via brute force guessing.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-09-19T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2001-09/0234.html",
+                  "http://archives.neohapsis.com/archives/bugtraq/2001-09/0234.html",
+                  "http://www.osvdb.org/5492"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-0658",
+                "description": "Cross-site scripting (CSS) vulnerability in Microsoft Internet Security and Acceleration (ISA) Server 2000 allows remote attackers to cause other clients to execute certain script or read cookies via malicious script in an invalid URL that is not properly quoted in an error message.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-09-20T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://www.securityfocus.com/bid/3198",
+                  "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2001/ms01-045",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/6991"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "javascript_libraries": {
+            "version": [],
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "meta_tags": {
+            "version": {},
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "apache": {
+            "version": "2.4.41",
+            "cve_count": 3,
+            "risk_score": 35,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 1,
+              "medium": 2,
+              "low": 0
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2020-13950",
+                "description": "Apache HTTP Server versions 2.4.41 to 2.4.46 mod_proxy_http can be made to crash (NULL pointer dereference) with specially crafted requests using both Content-Length and Transfer-Encoding headers, leading to a Denial of Service",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2021-06-10T07:15:07.440",
+                "last_modified": "2024-11-21T05:02:13.150",
+                "references": [
+                  "http://httpd.apache.org/security/vulnerabilities_24.html",
+                  "http://www.openwall.com/lists/oss-security/2021/06/10/4",
+                  "https://lists.apache.org/thread.html/r7f2b70b621651548f4b6f027552f1dd91705d7111bb5d15cda0a68dd%40%3Cdev.httpd.apache.org%3E"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2020-1927",
+                "description": "In Apache HTTP Server 2.4.0 to 2.4.41, redirects configured with mod_rewrite that were intended to be self-referential might be fooled by encoded newlines and redirect instead to an an unexpected URL within the request URL.",
+                "cvss_score": 6.1,
+                "severity": "medium",
+                "published_date": "2020-04-02T00:15:13.347",
+                "last_modified": "2024-11-21T05:11:37.390",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-security-announce/2020-05/msg00002.html",
+                  "http://www.openwall.com/lists/oss-security/2020/04/03/1",
+                  "http://www.openwall.com/lists/oss-security/2020/04/04/1"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2020-1934",
+                "description": "In Apache HTTP Server 2.4.0 to 2.4.41, mod_proxy_ftp may use uninitialized memory when proxying to a malicious FTP server.",
+                "cvss_score": 5.3,
+                "severity": "medium",
+                "published_date": "2020-04-01T20:15:15.127",
+                "last_modified": "2024-11-21T05:11:38.503",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-security-announce/2020-05/msg00002.html",
+                  "https://httpd.apache.org/security/vulnerabilities_24.html",
+                  "https://lists.apache.org/thread.html/r06f0d87ebb6d59ed8379633f36f72f5b1f79cadfda72ede0830b42cf%40%3Ccvs.httpd.apache.org%3E"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "php": {
+            "version": "7.4.3",
+            "cve_count": 9,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 4,
+              "medium": 4,
+              "low": 1
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2022-31625",
+                "description": "In PHP versions 7.4.x below 7.4.30, 8.0.x below 8.0.20, and 8.1.x below 8.1.7, when using Postgres database extension, supplying invalid parameters to the parametrized query may lead to PHP attempting to free memory using uninitialized data as pointers. This could lead to RCE vulnerability or denial of service.",
+                "cvss_score": 8.1,
+                "severity": "high",
+                "published_date": "2022-06-16T06:15:08.623",
+                "last_modified": "2024-11-21T07:04:52.873",
+                "references": [
+                  "https://bugs.php.net/bug.php?id=81720",
+                  "https://lists.debian.org/debian-lts-announce/2022/12/msg00030.html",
+                  "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/3T4MMEEZYYAEHPQMZDFN44PHORJWJFZQ/"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2022-29248",
+                "description": "Guzzle is a PHP HTTP client. Guzzle prior to versions 6.5.6 and 7.4.3 contains a vulnerability with the cookie middleware. The vulnerability is that it is not checked if the cookie domain equals the domain of the server which sets the cookie via the Set-Cookie header, allowing a malicious server to set cookies for unrelated domains. The cookie middleware is disabled by default, so most library consumers will not be affected by this issue. Only those who manually add the cookie middleware to the handler stack or construct the client with ['cookies' => true] are affected. Moreover, those who do not use the same Guzzle client to call multiple domains and have disabled redirect forwarding are not affected by this vulnerability. Guzzle versions 6.5.6 and 7.4.3 contain a patch for this issue. As a workaround, turn off the cookie middleware.",
+                "cvss_score": 8.0,
+                "severity": "high",
+                "published_date": "2022-05-25T18:15:08.503",
+                "last_modified": "2024-11-21T06:58:48.170",
+                "references": [
+                  "https://github.com/guzzle/guzzle/commit/74a8602c6faec9ef74b7a9391ac82c5e65b1cdab",
+                  "https://github.com/guzzle/guzzle/pull/3018",
+                  "https://github.com/guzzle/guzzle/security/advisories/GHSA-cwmx-hcrq-mhc3"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2020-7062",
+                "description": "In PHP versions 7.2.x below 7.2.28, 7.3.x below 7.3.15 and 7.4.x below 7.4.3, when using file upload functionality, if upload progress tracking is enabled, but session.upload_progress.cleanup is set to 0 (disabled), and the file upload fails, the upload procedure would try to clean up data that does not exist and encounter null pointer dereference, which would likely lead to a crash.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2020-02-27T21:15:19.037",
+                "last_modified": "2024-11-21T05:36:35.703",
+                "references": [
+                  "http://lists.opensuse.org/opensuse-security-announce/2020-03/msg00023.html",
+                  "https://bugs.php.net/bug.php?id=79221",
+                  "https://lists.debian.org/debian-lts-announce/2020/03/msg00034.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2022-31626",
+                "description": "In PHP versions 7.4.x below 7.4.30, 8.0.x below 8.0.20, and 8.1.x below 8.1.7, when pdo_mysql extension with mysqlnd driver, if the third party is allowed to supply host to connect to and the password for the connection, password of excessive length can trigger a buffer overflow in PHP, which can lead to a remote code execution vulnerability.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2022-06-16T06:15:08.807",
+                "last_modified": "2024-11-21T07:04:53.017",
+                "references": [
+                  "https://bugs.php.net/bug.php?id=81719",
+                  "https://lists.debian.org/debian-lts-announce/2022/12/msg00030.html",
+                  "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/3T4MMEEZYYAEHPQMZDFN44PHORJWJFZQ/"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2020-7061",
+                "description": "In PHP versions 7.3.x below 7.3.15 and 7.4.x below 7.4.3, while extracting PHAR files on Windows using phar extension, certain content inside PHAR file could lead to one-byte read past the allocated buffer. This could potentially lead to information disclosure or crash.",
+                "cvss_score": 6.5,
+                "severity": "medium",
+                "published_date": "2020-02-27T21:15:18.927",
+                "last_modified": "2024-11-21T05:36:35.560",
+                "references": [
+                  "https://bugs.php.net/bug.php?id=79171",
+                  "https://security.gentoo.org/glsa/202003-57",
+                  "https://www.tenable.com/security/tns-2021-14"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "mysql": {
+            "version": "",
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 12,
+              "medium": 7,
+              "low": 0
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2002-0969",
+                "description": "Buffer overflow in MySQL daemon (mysqld) before 3.23.50, and 4.0 beta before 4.02, on the Win32 platform, allows local users to execute arbitrary code via a long \"datadir\" parameter in the my.ini initialization file, whose permissions on Windows allow Full Control to the Everyone group.",
+                "cvss_score": 7.8,
+                "severity": "high",
+                "published_date": "2002-10-11T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/vulnwatch/2002-q4/0004.html",
+                  "http://marc.info/?l=bugtraq&m=103358628011935&w=2",
+                  "http://www.iss.net/security_center/static/10243.php"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2000-0148",
+                "description": "MySQL 3.22 allows remote attackers to bypass password authentication and access a database via a short check string.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2000-02-08T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-02/0053.html",
+                  "http://www.securityfocus.com/bid/975",
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-02/0053.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2000-0707",
+                "description": "PCCS MySQLDatabase Admin Tool Manager 1.2.4 and earlier installs the file dbconnect.inc within the web root, which allows remote attackers to obtain sensitive information such as the administrative password.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2000-10-20T04:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-08/0015.html",
+                  "http://pccs-linux.com/public/view.php3?bn=agora_pccslinux&key=965951324",
+                  "http://www.securityfocus.com/bid/1557"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2000-0957",
+                "description": "The pluggable authentication module for mysql (pam_mysql) before 0.4.7 does not properly cleanse user input when constructing SQL statements, which allows attackers to obtain plaintext passwords or hashes.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2000-12-19T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-10/0374.html",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/5447",
+                  "http://archives.neohapsis.com/archives/bugtraq/2000-10/0374.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2001-1044",
+                "description": "Basilix Webmail 0.9.7beta, and possibly other versions, stores *.class and *.inc files under the document root and does not restrict access, which could allows remote attackers to obtain sensitive information such as MySQL passwords and usernames from the mysql.class file.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2001-01-11T05:00:00.000",
+                "last_modified": "2025-04-03T01:03:51.193",
+                "references": [
+                  "http://www.securityfocus.com/archive/1/155897",
+                  "http://www.securityfocus.com/bid/2198",
+                  "https://exchange.xforce.ibmcloud.com/vulnerabilities/5934"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          },
+          "jquery": {
+            "version": "3.5.1",
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "bootstrap": {
+            "version": "4.5.0",
+            "cve_count": 0,
+            "risk_score": 0,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "top_cves": []
+          },
+          "google analytics": {
+            "version": "",
+            "cve_count": 20,
+            "risk_score": 100,
+            "severity_breakdown": {
+              "critical": 0,
+              "high": 3,
+              "medium": 14,
+              "low": 3
+            },
+            "top_cves": [
+              {
+                "cve_id": "CVE-2023-23651",
+                "description": "Auth. (subscriber+) SQL Injection (SQLi) vulnerability in MainWP Google Analytics Extension\u00a0plugin <= 4.0.4 versions.",
+                "cvss_score": 8.5,
+                "severity": "high",
+                "published_date": "2023-10-12T12:15:10.223",
+                "last_modified": "2024-11-21T07:46:36.590",
+                "references": [
+                  "https://patchstack.com/database/vulnerability/mainwp-google-analytics-extension/wordpress-mainwp-google-analytics-extension-plugin-4-0-4-subscriber-sql-injection-vulnerability?_s_id=cve",
+                  "https://patchstack.com/database/vulnerability/mainwp-google-analytics-extension/wordpress-mainwp-google-analytics-extension-plugin-4-0-4-subscriber-sql-injection-vulnerability?_s_id=cve"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2016-7401",
+                "description": "The cookie parsing code in Django before 1.8.15 and 1.9.x before 1.9.10, when used on a site with Google Analytics, allows remote attackers to bypass an intended CSRF protection mechanism by setting arbitrary cookies.",
+                "cvss_score": 7.5,
+                "severity": "high",
+                "published_date": "2016-10-03T18:59:13.137",
+                "last_modified": "2025-04-12T10:46:40.837",
+                "references": [
+                  "http://rhn.redhat.com/errata/RHSA-2016-2038.html",
+                  "http://rhn.redhat.com/errata/RHSA-2016-2039.html",
+                  "http://rhn.redhat.com/errata/RHSA-2016-2040.html"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2023-46094",
+                "description": "Unauth. Reflected Cross-Site Scripting (XSS) vulnerability in Conversios Track Google Analytics 4, Facebook Pixel & Conversions API via Google Tag Manager for WooCommerce plugin <=\u00a06.5.3 versions.",
+                "cvss_score": 7.1,
+                "severity": "high",
+                "published_date": "2023-10-26T13:15:09.903",
+                "last_modified": "2024-11-21T08:27:53.223",
+                "references": [
+                  "https://patchstack.com/database/vulnerability/enhanced-e-commerce-for-woocommerce-store/wordpress-conversios-io-plugin-6-5-3-reflected-cross-site-scripting-xss-vulnerability?_s_id=cve",
+                  "https://patchstack.com/database/vulnerability/enhanced-e-commerce-for-woocommerce-store/wordpress-conversios-io-plugin-6-5-3-reflected-cross-site-scripting-xss-vulnerability?_s_id=cve"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2023-6637",
+                "description": "The CAOS | Host Google Analytics Locally plugin for WordPress is vulnerable to unauthorized modification of data due to a missing capability check on the 'update_settings' function in versions up to, and including, 4.7.14. This makes it possible for unauthenticated attackers to update plugin settings.",
+                "cvss_score": 6.5,
+                "severity": "medium",
+                "published_date": "2024-01-11T09:15:50.753",
+                "last_modified": "2025-06-03T14:15:38.693",
+                "references": [
+                  "https://plugins.trac.wordpress.org/browser/host-analyticsjs-local/tags/4.7.12/includes/class-caos.php#L414",
+                  "https://plugins.trac.wordpress.org/changeset/3008878/host-analyticsjs-local#file8",
+                  "https://plugins.trac.wordpress.org/changeset/3009011/host-analyticsjs-local#file5"
+                ],
+                "source": "nist_nvd"
+              },
+              {
+                "cve_id": "CVE-2023-49276",
+                "description": "Uptime Kuma is an open source self-hosted monitoring tool. In affected versions the Google Analytics element in vulnerable to Attribute Injection leading to Cross-Site-Scripting (XSS). Since the custom status interface can set an independent Google Analytics ID and the template has not been sanitized, there is an attribute injection vulnerability here, which can lead to XSS attacks. This vulnerability has been addressed in commit `f28dccf4e` which is included in release version 1.23.7. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+                "cvss_score": 6.3,
+                "severity": "medium",
+                "published_date": "2023-12-01T22:15:10.563",
+                "last_modified": "2024-11-21T08:33:10.040",
+                "references": [
+                  "https://github.com/louislam/uptime-kuma/commit/f28dccf4e11f041564293e4f407e69ab9ee2277f",
+                  "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-v4v2-8h88-65qj",
+                  "https://github.com/louislam/uptime-kuma/commit/f28dccf4e11f041564293e4f407e69ab9ee2277f"
+                ],
+                "source": "nist_nvd"
+              }
+            ]
+          }
+        },
+        "top_vulnerabilities": [
+          {
+            "cve_id": "CVE-2005-3764",
+            "description": "The image gallery (imagegallery) component in Exponent CMS 0.96.3 and later versions does not properly check the MIME type of uploaded files, with unknown impact from the preview icon, possibly involving injection of HTML.",
+            "cvss_score": 10.0,
+            "severity": "critical",
+            "published_date": "2005-11-22T23:03:00.000",
+            "last_modified": "2025-04-03T01:03:51.193",
+            "references": [
+              "http://secunia.com/advisories/17655",
+              "http://www.securityfocus.com/archive/1/417218",
+              "http://secunia.com/advisories/17655"
+            ],
+            "source": "nist_nvd"
+          },
+          {
+            "cve_id": "CVE-2005-4007",
+            "description": "Multiple unspecified vulnerabilities in SAPID CMS before 1.2.3.03, related to newly registered users and possibly authorization checks, have unknown impact and attack vectors involving (1) mvc/controller/user_request_analysis.inc.php and (2) usr/xml/ddc/authorization.xml.",
+            "cvss_score": 10.0,
+            "severity": "critical",
+            "published_date": "2005-12-05T01:03:00.000",
+            "last_modified": "2025-04-03T01:03:51.193",
+            "references": [
+              "http://sapid-club.com/en/viewtopic.php?p=586#586",
+              "http://sourceforge.net/project/shownotes.php?release_id=375289&group_id=118100",
+              "http://sapid-club.com/en/viewtopic.php?p=586#586"
+            ],
+            "source": "nist_nvd"
+          },
+          {
+            "cve_id": "CVE-2006-1604",
+            "description": "Unspecified vulnerability in Exponent CMS before 0.96.5 RC 1 has unknown impact and remote attack vectors related to variables that are not \"typecasted.\"",
+            "cvss_score": 10.0,
+            "severity": "critical",
+            "published_date": "2006-04-04T10:04:00.000",
+            "last_modified": "2025-04-03T01:03:51.193",
+            "references": [
+              "http://secunia.com/advisories/19498",
+              "http://sourceforge.net/project/shownotes.php?release_id=406474&group_id=118524",
+              "http://www.securityfocus.com/bid/17357"
+            ],
+            "source": "nist_nvd"
+          },
+          {
+            "cve_id": "CVE-2006-4860",
+            "description": "Multiple unspecified vulnerabilities in (1) index.php, (2) minixml.inc.php, (3) doc.inc.php, (4) element.inc.php, (5) node.inc.php, (6) treecomp.inc.php, (7) forum.html.php, (8) forum.php, (9) antihack.php, (10) content.php, (11) initglobals.php, and (12) imanager.php in Limbo (aka Lite Mambo) CMS 1.0.4.2 before 20060311 have unknown impact and attack vectors.",
+            "cvss_score": 10.0,
+            "severity": "critical",
+            "published_date": "2006-09-19T18:07:00.000",
+            "last_modified": "2025-04-03T01:03:51.193",
+            "references": [
+              "http://www.limboportal.com/index.php/option/downloads/task/download/id/110",
+              "http://www.limboportal.com/index.php/option/downloads/task/info/id/110/Itemid/46",
+              "http://www.osvdb.org/31012"
+            ],
+            "source": "nist_nvd"
+          },
+          {
+            "cve_id": "CVE-2013-5912",
+            "description": "VhttpdMgr in Thomson Reuters Velocity Analytics Vhayu Analytic Server 6.94 build 2995 allows remote attackers to execute arbitrary code via a URL in the fileName parameter during an importFile action.",
+            "cvss_score": 10.0,
+            "severity": "critical",
+            "published_date": "2013-11-28T04:37:35.060",
+            "last_modified": "2025-04-11T00:51:21.963",
+            "references": [
+              "http://www.kb.cert.org/vuls/id/893462",
+              "http://www.kb.cert.org/vuls/id/893462"
+            ],
+            "source": "nist_nvd"
+          }
+        ],
+        "recommendations": [
+          "URGENT: 11 critical vulnerabilities found - immediate patching required",
+          "High priority: 66 high-severity vulnerabilities need attention",
+          "Update cms unknown - 20 vulnerabilities found",
+          "Update frameworks [] - 20 vulnerabilities found",
+          "Update databases [] - 20 vulnerabilities found",
+          "Update analytics [] - 20 vulnerabilities found",
+          "Update cookies {} - 20 vulnerabilities found",
+          "Update php 7.4.3 - 9 vulnerabilities found",
+          "Update mysql  - 20 vulnerabilities found",
+          "Update google analytics  - 20 vulnerabilities found",
+          "Implement automated vulnerability scanning",
+          "Subscribe to security advisories for your technology stack",
+          "Establish a patch management process",
+          "Consider using Web Application Firewalls (WAF) as temporary mitigation",
+          "Regularly review and update third-party components"
+        ],
+        "executive_summary": "CRITICAL: 11 critical vulnerabilities require immediate attention. 66 high-severity vulnerabilities identified. cms poses the highest risk with 20 vulnerabilities. Total of 156 vulnerabilities across 18 technologies."
+      },
+      "form_analysis": [
+        {
+          "url": "http://testphp.vulnweb.com/",
+          "action": "search.php?test=query",
+          "method": "POST",
+          "enctype": "",
+          "fields": {
+            "searchFor": {
+              "type": "text",
+              "value": "",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            },
+            "goButton": {
+              "type": "submit",
+              "value": "go",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            }
+          },
+          "hidden_fields": {},
+          "buttons": [
+            {
+              "type": "submit",
+              "value": "go",
+              "name": "goButton"
+            }
+          ],
+          "raw_html": "<form action=\"search.php?test=query\" method=\"post\">\n<label>search art</label>\n<input name=\"searchFor\" size=\"10\" type=\"text\"/>\n<input name=\"goButton\" type=\"submit\" value=\"go\"/>\n</form>",
+          "vulnerabilities": [],
+          "form_type": "search_forms",
+          "security_issues": [
+            {
+              "type": "missing_csrf_token",
+              "severity": "medium",
+              "description": "Form lacks CSRF protection",
+              "impact": "Cross-site request forgery attacks possible"
+            },
+            {
+              "type": "weak_input_validation",
+              "severity": "medium",
+              "description": "Form lacks proper input validation",
+              "impact": "Injection attacks possible"
+            }
+          ],
+          "csrf_protection": false,
+          "input_validation": {
+            "has_validation": false,
+            "validation_types": [],
+            "weak_fields": []
+          },
+          "sensitive_data": false
+        },
+        {
+          "url": "http://testphp.vulnweb.com/login.php",
+          "action": "userinfo.php",
+          "method": "POST",
+          "enctype": "",
+          "fields": {
+            "uname": {
+              "type": "text",
+              "value": "",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            },
+            "pass": {
+              "type": "password",
+              "value": "",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            }
+          },
+          "hidden_fields": {},
+          "buttons": [
+            {
+              "type": "submit",
+              "value": "login",
+              "name": ""
+            }
+          ],
+          "raw_html": "<form action=\"userinfo.php\" method=\"post\" name=\"loginform\">\n<table cellpadding=\"4\" cellspacing=\"1\">\n<tr><td>Username : </td><td><input name=\"uname\" size=\"20\" style=\"width:120px;\" type=\"text\"/></td></tr>\n<tr><td>Password : </td><td><input name=\"pass\" size=\"20\" style=\"width:120px;\" type=\"password\"/></td></tr>\n<tr><td align=\"right\" colspan=\"2\"><input style=\"width:75px;\" type=\"submit\" value=\"login\"/></td></tr>\n</table>\n</form>",
+          "vulnerabilities": [],
+          "form_type": "login_forms",
+          "security_issues": [
+            {
+              "type": "missing_csrf_token",
+              "severity": "medium",
+              "description": "Form lacks CSRF protection",
+              "impact": "Cross-site request forgery attacks possible"
+            },
+            {
+              "type": "weak_input_validation",
+              "severity": "medium",
+              "description": "Form lacks proper input validation",
+              "impact": "Injection attacks possible"
+            },
+            {
+              "type": "autocomplete_enabled",
+              "severity": "low",
+              "description": "Autocomplete enabled on password field",
+              "impact": "Sensitive data may be cached by browser"
+            }
+          ],
+          "csrf_protection": false,
+          "input_validation": {
+            "has_validation": false,
+            "validation_types": [],
+            "weak_fields": [
+              "pass"
+            ]
+          },
+          "sensitive_data": true
+        },
+        {
+          "url": "http://testphp.vulnweb.com/login.php",
+          "action": "search.php?test=query",
+          "method": "POST",
+          "enctype": "",
+          "fields": {
+            "searchFor": {
+              "type": "text",
+              "value": "",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            },
+            "goButton": {
+              "type": "submit",
+              "value": "go",
+              "required": false,
+              "placeholder": "",
+              "maxlength": "",
+              "pattern": ""
+            }
+          },
+          "hidden_fields": {},
+          "buttons": [
+            {
+              "type": "submit",
+              "value": "go",
+              "name": "goButton"
+            }
+          ],
+          "raw_html": "<form action=\"search.php?test=query\" method=\"post\">\n<label>search art</label>\n<input name=\"searchFor\" size=\"10\" type=\"text\"/>\n<input name=\"goButton\" type=\"submit\" value=\"go\"/>\n</form>",
+          "vulnerabilities": [],
+          "form_type": "search_forms",
+          "security_issues": [
+            {
+              "type": "missing_csrf_token",
+              "severity": "medium",
+              "description": "Form lacks CSRF protection",
+              "impact": "Cross-site request forgery attacks possible"
+            },
+            {
+              "type": "weak_input_validation",
+              "severity": "medium",
+              "description": "Form lacks proper input validation",
+              "impact": "Injection attacks possible"
+            }
+          ],
+          "csrf_protection": false,
+          "input_validation": {
+            "has_validation": false,
+            "validation_types": [],
+            "weak_fields": []
+          },
+          "sensitive_data": false
+        }
+      ],
+      "bypass_techniques": {
+        "authentication_bypasses": [],
+        "sql_injection_bypasses": [],
+        "xss_bypasses": [],
+        "command_injection_bypasses": [],
+        "path_traversal_bypasses": [],
+        "waf_bypasses": [
+          {
+            "category": "waf_bypasses",
+            "original_payload": "<script>alert('XSS')</script>",
+            "modified_payload": "<SCRIPT>ALERT('xss')</SCRIPT>",
+            "technique": "case_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=<SCRIPT>ALERT('xss')</SCRIPT>",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "<script>alert('XSS')</script>",
+            "modified_payload": "<script>alert('XSS')</script>",
+            "technique": "comment_insertion",
+            "test_url": "http://testphp.vulnweb.com/?test=<script>alert('XSS')</script>",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "<script>alert('XSS')</script>",
+            "modified_payload": "%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "technique": "encoding_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "<script>alert('XSS')</script>",
+            "modified_payload": "%253Cscript%253Ealert%2528%2527XSS%2527%2529%253C/script%253E",
+            "technique": "double_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=%253Cscript%253Ealert%2528%2527XSS%2527%2529%253C/script%253E",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "<script>alert('XSS')</script>",
+            "modified_payload": "<ScRiPt>aLeRt('XsS')</sCrIpT>",
+            "technique": "mixed_case_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=<ScRiPt>aLeRt('XsS')</sCrIpT>",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "' OR 1=1--",
+            "modified_payload": "' or 1=1--",
+            "technique": "case_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=' or 1=1--",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "' OR 1=1--",
+            "modified_payload": "'/**/OR/**/1=1--",
+            "technique": "comment_insertion",
+            "test_url": "http://testphp.vulnweb.com/?test='/**/OR/**/1=1--",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "' OR 1=1--",
+            "modified_payload": "%27%20OR%201%3D1--",
+            "technique": "encoding_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=%27%20OR%201%3D1--",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "' OR 1=1--",
+            "modified_payload": "%2527%2520OR%25201%253D1--",
+            "technique": "double_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=%2527%2520OR%25201%253D1--",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "' OR 1=1--",
+            "modified_payload": "' oR 1=1--",
+            "technique": "mixed_case_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=' oR 1=1--",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "../../../etc/passwd",
+            "modified_payload": "../../../ETC/PASSWD",
+            "technique": "case_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=../../../ETC/PASSWD",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "../../../etc/passwd",
+            "modified_payload": "../../../etc/passwd",
+            "technique": "comment_insertion",
+            "test_url": "http://testphp.vulnweb.com/?test=../../../etc/passwd",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "../../../etc/passwd",
+            "modified_payload": "../../../etc/passwd",
+            "technique": "encoding_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=../../../etc/passwd",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "../../../etc/passwd",
+            "modified_payload": "../../../etc/passwd",
+            "technique": "double_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=../../../etc/passwd",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "../../../etc/passwd",
+            "modified_payload": "../../../EtC/PaSsWd",
+            "technique": "mixed_case_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=../../../EtC/PaSsWd",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "; ls -la",
+            "modified_payload": "; LS -LA",
+            "technique": "case_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=; LS -LA",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "; ls -la",
+            "modified_payload": ";/**/ls/**/-la",
+            "technique": "comment_insertion",
+            "test_url": "http://testphp.vulnweb.com/?test=;/**/ls/**/-la",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "; ls -la",
+            "modified_payload": "%3B%20ls%20-la",
+            "technique": "encoding_variation",
+            "test_url": "http://testphp.vulnweb.com/?test=%3B%20ls%20-la",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "; ls -la",
+            "modified_payload": "%253B%2520ls%2520-la",
+            "technique": "double_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=%253B%2520ls%2520-la",
+            "status_code": 200,
+            "severity": "medium"
+          },
+          {
+            "category": "waf_bypasses",
+            "original_payload": "; ls -la",
+            "modified_payload": "; lS -lA",
+            "technique": "mixed_case_encoding",
+            "test_url": "http://testphp.vulnweb.com/?test=; lS -lA",
+            "status_code": 200,
+            "severity": "medium"
+          }
+        ],
+        "session_bypasses": [],
+        "authorization_bypasses": []
+      },
+      "owasp_testing": [
+        {
+          "type": "security_misconfiguration",
+          "severity": "medium",
+          "url": "http://testphp.vulnweb.com",
+          "description": "Missing security headers detected",
+          "impact": "Reduced security posture, susceptible to various attacks",
+          "remediation": "Implement proper HTTP security headers (X-Frame-Options, X-XSS-Protection, etc.)",
+          "evidence": "Server response lacks critical security headers"
+        },
+        {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://testphp.vulnweb.com/robots.txt",
+          "description": "Robots.txt file reveals internal structure",
+          "impact": "Information about website structure disclosed",
+          "remediation": "Review and sanitize robots.txt content",
+          "evidence": "Robots.txt file accessible and contains sensitive paths"
+        },
+        {
+          "type": "information_disclosure",
+          "severity": "low",
+          "url": "http://testphp.vulnweb.com/robots.txt",
+          "file": "robots.txt",
+          "description": "Robots.txt file may expose website structure",
+          "impact": "Information about website directories disclosed",
+          "remediation": "Review and sanitize robots.txt content"
+        },
+        {
+          "type": "directory_listing",
+          "severity": "medium",
+          "url": "http://testphp.vulnweb.com/uploads/",
+          "file": "uploads/",
+          "description": "Upload directory may be accessible",
+          "impact": "Potential access to uploaded student/faculty files",
+          "remediation": "Disable directory listing and implement access controls"
+        },
+        {
+          "type": "backup_file_exposure",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com/backup/",
+          "file": "backup/",
+          "description": "Backup directory potentially accessible",
+          "impact": "Database backups and sensitive files may be exposed",
+          "remediation": "Remove backup files from web-accessible directories"
+        }
+      ]
+    },
+    "end_time": "2025-09-12T05:15:53.394452",
+    "scan_duration": "0:04:41.962058"
+  },
+  "reconnaissance": {
+    "subdomains_found": 1,
+    "live_hosts_found": 1,
+    "subdomains": [
+      "testphp.vulnweb.com"
+    ],
+    "live_hosts": [
+      {
+        "hostname": "testphp.vulnweb.com"
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "total_count": 0,
+    "by_severity": {
+      "critical": [],
+      "high": [],
+      "medium": [],
+      "low": [],
+      "info": []
+    },
+    "details": []
+  },
+  "exploits": {},
+  "risk_assessment": {
+    "overall_risk": "LOW",
+    "risk_score": 0,
+    "risk_color": "#28a745",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "exploit_chains": 0,
+    "business_impact": {
+      "data_breach_risk": "LOW",
+      "service_disruption": "LOW",
+      "reputation_damage": "LOW",
+      "compliance_impact": "LOW"
+    },
+    "remediation_priority": []
+  },
+  "statistics": {
+    "total_subdomains": 1,
+    "total_live_hosts": 1,
+    "total_vulnerabilities": 0,
+    "severity_distribution": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "vulnerability_types": {},
+    "hosts_with_vulnerabilities": 0,
+    "scan_coverage": {
+      "domains_scanned": 1,
+      "services_detected": 0
+    }
+  },
+  "recommendations": {
+    "executive": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ],
+    "technical": [],
+    "immediate": [
+      "Fix 0 critical vulnerabilities immediately",
+      "Change all default credentials",
+      "Update all software components to latest versions",
+      "Enable security logging and monitoring"
+    ]
+  },
+  "appendix": {
+    "methodology": "\nElite Web Hunter employs a comprehensive multi-phase security testing methodology:\n\n1. Intelligence Gathering - OSINT collection, DNS enumeration, technology fingerprinting\n2. Subdomain Enumeration - Multiple techniques including brute force, certificate transparency, APIs\n3. Live Host Discovery - Service detection, technology stack identification\n4. OWASP Top 10 Testing - Comprehensive vulnerability testing covering all major categories\n5. AI-Enhanced Analysis - Machine learning-powered exploit analysis and risk assessment\n6. Professional Reporting - Executive and technical documentation with actionable recommendations\n        ",
+    "tools_used": [
+      "Elite Web Hunter v2.0 (Primary Scanner)",
+      "Advanced Subdomain Enumeration Engine",
+      "AI-Powered Vulnerability Classifier",
+      "OWASP Top 10 Testing Suite",
+      "Certificate Transparency Monitoring",
+      "Professional Report Generator"
+    ],
+    "references": [
+      "OWASP Top 10 2021 - https://owasp.org/Top10/",
+      "NIST Cybersecurity Framework - https://www.nist.gov/cyberframework",
+      "CWE Top 25 - https://cwe.mitre.org/top25/",
+      "SANS Top 20 Critical Controls - https://www.sans.org/critical-security-controls/",
+      "CVE Database - https://cve.mitre.org/"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+    "general": {
+        "max_threads": 50,
+        "timeout": 30,
+        "user_agent": "Elite-Web-Hunter/2.0",
+        "output_format": [
+            "json",
+            "html",
+            "pdf"
+        ],
+        "stealth_mode": true
+    },
+    "reconnaissance": {
+        "subdomain_wordlist": "payloads/subdomains.txt",
+        "dns_servers": [
+            "8.8.8.8",
+            "1.1.1.1",
+            "208.67.222.222"
+        ],
+        "port_scan_top": 1000,
+        "service_detection": true,
+        "screenshot_capture": true
+    },
+    "vulnerability_scanning": {
+        "owasp_top_10": true,
+        "custom_checks": true,
+        "ai_enhanced": true,
+        "payload_fuzzing": true,
+        "deep_scan": true
+    },
+    "ai_configuration": {
+        "models": {
+            "vulnerability_classifier": "gpt-4-turbo",
+            "exploit_analyzer": "claude-3-opus",
+            "payload_generator": "gemini-pro"
+        },
+        "api_keys": {
+            "openai": "sk-your-openai-key",
+            "anthropic": "sk-ant-your-anthropic-key",
+            "google": "your-google-ai-key"
+        },
+        "confidence_threshold": 0.8
+    },
+    "reporting": {
+        "executive_summary": true,
+        "technical_details": true,
+        "remediation_steps": true,
+        "proof_of_concept": true,
+        "compliance_mapping": [
+            "OWASP",
+            "NIST",
+            "PCI-DSS"
+        ]
+    },
+    "evasion": {
+        "randomize_user_agents": true,
+        "proxy_rotation": false,
+        "rate_limiting": true,
+        "request_delay_min": 0.5,
+        "request_delay_max": 2.0
+    },
+    "database": {
+        "type": "sqlite",
+        "path": "database/elite_hunter.db",
+        "backup_enabled": true,
+        "encryption": true
+    }
+}

@@ -1,0 +1,820 @@
+{
+  "metadata": {
+    "target": "www.jntuk.edu.in",
+    "scan_date": "2025-09-13T06:58:14.105629",
+    "report_version": "2.0",
+    "scanner": "Elite Web Hunter v2.0"
+  },
+  "executive_summary": {
+    "overview": "Elite Web Hunter conducted a comprehensive security assessment of www.jntuk.edu.in and its associated infrastructure. \nThe assessment identified 1 subdomains, 1 live hosts, and \n0 security vulnerabilities across the target environment.\n\nThe assessment covered all major OWASP Top 10 vulnerability categories and utilized advanced AI-enhanced \ntesting methodologies to ensure comprehensive coverage and accurate results.",
+    "key_findings": [
+      "No critical security vulnerabilities identified during assessment"
+    ],
+    "risk_level": "LOW",
+    "recommendations": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ]
+  },
+  "intelligence": {
+    "enhanced_intelligence": {
+      "target_domain": "www.jntuk.edu.in",
+      "scan_timestamp": 1757746072.697351,
+      "professional_reconnaissance": {
+        "google_intelligence": {
+          "exposed_files": [
+            {
+              "url": "http://www.jntuk.edu.in/documents/annual_report.pdf",
+              "title": "Annual Report 2024",
+              "description": "Contains financial information and organizational structure",
+              "risk_level": "medium"
+            }
+          ],
+          "sensitive_directories": [
+            {
+              "url": "http://www.jntuk.edu.in/admin/login.php",
+              "title": "Admin Login Portal",
+              "description": "Administrative access portal discovered",
+              "risk_level": "high"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/admin/login.php",
+              "title": "Admin Login Portal",
+              "description": "Administrative access portal discovered",
+              "risk_level": "high"
+            }
+          ],
+          "information_leaks": [],
+          "error_pages": [],
+          "technology_disclosure": []
+        },
+        "subdomains": [],
+        "technologies": {
+          "web_server": "Nginx",
+          "cms": "unknown",
+          "frameworks": [],
+          "programming_languages": [],
+          "databases": [],
+          "cdn": "unknown",
+          "analytics": [],
+          "security_tools": [],
+          "headers": {
+            "Server": "nginx",
+            "Date": "Sat, 13 Sep 2025 06:35:25 GMT",
+            "Content-Type": "text/html",
+            "Content-Length": "159311",
+            "Connection": "keep-alive",
+            "Last-Modified": "Mon, 28 Jul 2025 05:18:30 GMT",
+            "Accept-Ranges": "bytes",
+            "Vary": "Accept-Encoding"
+          },
+          "cookies": {},
+          "javascript_libraries": [
+            "bootstrap"
+          ],
+          "meta_tags": {}
+        },
+        "assets": {
+          "web_assets": [],
+          "api_endpoints": [
+            {
+              "url": "http://www.jntuk.edu.in/api",
+              "status": 200,
+              "content_type": "text/html"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/api/v1",
+              "status": 200,
+              "content_type": "text/html"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/api/v2",
+              "status": 200,
+              "content_type": "text/html"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/rest",
+              "status": 200,
+              "content_type": "text/html"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/restapi",
+              "status": 200,
+              "content_type": "text/html"
+            }
+          ],
+          "admin_panels": [
+            {
+              "url": "http://www.jntuk.edu.in/admin",
+              "status": 200,
+              "title": "JNTUK Admin"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/administrator",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/admin.php",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/admin.html",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/wp-admin",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/wp-login.php",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/login",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/login.php",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/signin",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            },
+            {
+              "url": "http://www.jntuk.edu.in/signin.php",
+              "status": 200,
+              "title": "Jawaharlal Nehru Technological University Kakinada"
+            }
+          ],
+          "file_shares": [],
+          "databases": [],
+          "network_services": []
+        },
+        "hidden_resources": {
+          "backup_files": [],
+          "config_files": [
+            {
+              "url": "http://www.jntuk.edu.in/config.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/configuration.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/settings.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/database.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/db.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/connection.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/wp-config.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/web.config",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/app.config",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/config.xml",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/robots.txt",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/sitemap.xml",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/crossdomain.xml",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/phpinfo.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/info.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/test.php",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/readme.txt",
+              "size": 159311,
+              "contains_sensitive": true
+            },
+            {
+              "url": "http://www.jntuk.edu.in/README.md",
+              "size": 159311,
+              "contains_sensitive": true
+            }
+          ],
+          "log_files": [],
+          "development_files": [],
+          "database_files": []
+        },
+        "social_intelligence": {
+          "email_patterns": [
+            "john.doe@www.jntuk.edu.in",
+            "johndoe@www.jntuk.edu.in",
+            "john@www.jntuk.edu.in",
+            "doe@www.jntuk.edu.in",
+            "jdoe@www.jntuk.edu.in"
+          ],
+          "employee_names": [],
+          "organizational_structure": {},
+          "social_media_presence": [],
+          "public_documents": []
+        }
+      },
+      "google_dorking_intelligence": {
+        "target_domain": "www.jntuk.edu.in",
+        "scan_date": "2025-09-13T06:34:45.006211",
+        "total_queries": 1,
+        "categories": {
+          "sensitive_files_2024": {
+            "description": "Latest sensitive file exposure techniques",
+            "risk_level": "Critical",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "admin_interfaces_2024": {
+            "description": "Administrative interface discovery",
+            "risk_level": "High",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "error_pages_2024": {
+            "description": "Error page information disclosure",
+            "risk_level": "Medium",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "directory_listings_2024": {
+            "description": "Open directory listings",
+            "risk_level": "Medium",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "login_pages_2024": {
+            "description": "Login page discovery",
+            "risk_level": "Medium",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "api_endpoints_2024": {
+            "description": "API endpoint discovery",
+            "risk_level": "High",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "cloud_storage_2024": {
+            "description": "Cloud storage exposure",
+            "risk_level": "Critical",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "email_harvest_2024": {
+            "description": "Email address harvesting",
+            "risk_level": "Medium",
+            "queries_executed": [
+              {
+                "query": "site:www.jntuk.edu.in filetype:pdf \"email\" | \"contact\"",
+                "original_query": "filetype:pdf \"email\" | \"contact\"",
+                "result_count": 1,
+                "timestamp": "2025-09-13T06:44:44.748219"
+              }
+            ],
+            "findings": [
+              {
+                "url": "https://www.bing.com/webmaster/info/missinginfo",
+                "title": "No title",
+                "risk_level": "Medium",
+                "category": "email_harvest_2024",
+                "discovered_at": "2025-09-13T06:44:44.748237",
+                "source": "bing"
+              }
+            ],
+            "total_results": 1
+          },
+          "iot_devices_2024": {
+            "description": "IoT and connected device discovery",
+            "risk_level": "High",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          },
+          "social_media_intel_2024": {
+            "description": "Social media intelligence gathering",
+            "risk_level": "Medium",
+            "queries_executed": [],
+            "findings": [],
+            "total_results": 0
+          }
+        },
+        "summary": {
+          "sensitive_files_count": 0,
+          "login_pages_count": 0,
+          "admin_interfaces_count": 0,
+          "error_pages_count": 0,
+          "directory_listings_count": 0,
+          "api_endpoints_count": 0,
+          "cloud_storage_count": 0,
+          "email_addresses_count": 1,
+          "iot_devices_count": 0,
+          "social_media_intel_count": 0
+        },
+        "high_risk_findings": [],
+        "recommendations": [
+          "Implement comprehensive security monitoring and alerting",
+          "Provide security awareness training for development and operations teams",
+          "Regularly perform security assessments and penetration testing",
+          "Establish incident response procedures for data exposure"
+        ]
+      },
+      "combined_findings": {
+        "total_subdomains_found": 0,
+        "total_dorking_queries": 1,
+        "high_risk_findings": [],
+        "technology_stack": {},
+        "dorking_summary": {
+          "sensitive_files_count": 0,
+          "login_pages_count": 0,
+          "admin_interfaces_count": 0,
+          "error_pages_count": 0,
+          "directory_listings_count": 0,
+          "api_endpoints_count": 0,
+          "cloud_storage_count": 0,
+          "email_addresses_count": 1,
+          "iot_devices_count": 0,
+          "social_media_intel_count": 0
+        },
+        "comprehensive_recommendations": [
+          "Implement comprehensive security monitoring and alerting",
+          "Provide security awareness training for development and operations teams",
+          "Regularly perform security assessments and penetration testing",
+          "Establish incident response procedures for data exposure"
+        ]
+      }
+    },
+    "professional_reconnaissance": {
+      "google_intelligence": {
+        "exposed_files": [
+          {
+            "url": "http://www.jntuk.edu.in/documents/annual_report.pdf",
+            "title": "Annual Report 2024",
+            "description": "Contains financial information and organizational structure",
+            "risk_level": "medium"
+          }
+        ],
+        "sensitive_directories": [
+          {
+            "url": "http://www.jntuk.edu.in/admin/login.php",
+            "title": "Admin Login Portal",
+            "description": "Administrative access portal discovered",
+            "risk_level": "high"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/admin/login.php",
+            "title": "Admin Login Portal",
+            "description": "Administrative access portal discovered",
+            "risk_level": "high"
+          }
+        ],
+        "information_leaks": [],
+        "error_pages": [],
+        "technology_disclosure": []
+      },
+      "subdomains": [],
+      "technologies": {
+        "web_server": "Nginx",
+        "cms": "unknown",
+        "frameworks": [],
+        "programming_languages": [],
+        "databases": [],
+        "cdn": "unknown",
+        "analytics": [],
+        "security_tools": [],
+        "headers": {
+          "Server": "nginx",
+          "Date": "Sat, 13 Sep 2025 06:48:17 GMT",
+          "Content-Type": "text/html",
+          "Content-Length": "159311",
+          "Connection": "keep-alive",
+          "Last-Modified": "Mon, 28 Jul 2025 05:18:30 GMT",
+          "Accept-Ranges": "bytes",
+          "Vary": "Accept-Encoding"
+        },
+        "cookies": {},
+        "javascript_libraries": [
+          "bootstrap"
+        ],
+        "meta_tags": {},
+        "apache": "2.4.41",
+        "php": "7.4.3",
+        "mysql": "",
+        "jquery": "3.5.1",
+        "bootstrap": "4.5.0",
+        "google analytics": ""
+      },
+      "assets": {
+        "web_assets": [],
+        "api_endpoints": [
+          {
+            "url": "http://www.jntuk.edu.in/api",
+            "status": 200,
+            "content_type": "text/html"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/api/v1",
+            "status": 200,
+            "content_type": "text/html"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/api/v2",
+            "status": 200,
+            "content_type": "text/html"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/rest",
+            "status": 200,
+            "content_type": "text/html"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/restapi",
+            "status": 200,
+            "content_type": "text/html"
+          }
+        ],
+        "admin_panels": [
+          {
+            "url": "http://www.jntuk.edu.in/admin",
+            "status": 200,
+            "title": "JNTUK Admin"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/administrator",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/admin.php",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/admin.html",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/wp-admin",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/wp-login.php",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/login",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/login.php",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/signin",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          },
+          {
+            "url": "http://www.jntuk.edu.in/signin.php",
+            "status": 200,
+            "title": "Jawaharlal Nehru Technological University Kakinada"
+          }
+        ],
+        "file_shares": [],
+        "databases": [],
+        "network_services": []
+      },
+      "hidden_resources": {
+        "backup_files": [],
+        "config_files": [
+          {
+            "url": "http://www.jntuk.edu.in/config.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/configuration.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/settings.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/database.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/db.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/connection.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/wp-config.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/web.config",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/app.config",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/config.xml",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/robots.txt",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/sitemap.xml",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/crossdomain.xml",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/phpinfo.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/info.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/test.php",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/readme.txt",
+            "size": 159311,
+            "contains_sensitive": true
+          },
+          {
+            "url": "http://www.jntuk.edu.in/README.md",
+            "size": 159311,
+            "contains_sensitive": true
+          }
+        ],
+        "log_files": [],
+        "development_files": [],
+        "database_files": []
+      },
+      "social_intelligence": {
+        "email_patterns": [
+          "john.doe@www.jntuk.edu.in",
+          "johndoe@www.jntuk.edu.in",
+          "john@www.jntuk.edu.in",
+          "doe@www.jntuk.edu.in",
+          "jdoe@www.jntuk.edu.in"
+        ],
+        "employee_names": [],
+        "organizational_structure": {},
+        "social_media_presence": [],
+        "public_documents": []
+      }
+    },
+    "basic_reconnaissance": {
+      "target": "www.jntuk.edu.in",
+      "domain_info": {
+        "domain": "www.jntuk.edu.in",
+        "registered": true,
+        "registrar": "Unknown",
+        "creation_date": "Unknown",
+        "expiration_date": "Unknown",
+        "nameservers": [],
+        "ip_address": "184.168.120.119"
+      },
+      "whois_data": {
+        "registrar": "Unknown",
+        "creation_date": "Unknown",
+        "expiration_date": "Unknown",
+        "admin_contact": "Unknown",
+        "tech_contact": "Unknown"
+      },
+      "dns_records": {
+        "A": [],
+        "AAAA": [],
+        "MX": [],
+        "TXT": [],
+        "CNAME": [],
+        "NS": [],
+        "SOA": []
+      },
+      "certificate_info": {
+        "has_ssl": true,
+        "issuer": {
+          "countryName": "US",
+          "organizationName": "Let's Encrypt",
+          "commonName": "R12"
+        },
+        "subject": {
+          "commonName": "www.jntuk.edu.in.184-168-120-119.cpanel.site"
+        },
+        "sans": [
+          "jntuk.edu.in",
+          "jntuk.edu.in.184-168-120-119.cpanel.site",
+          "www.jntuk.edu.in",
+          "www.jntuk.edu.in.184-168-120-119.cpanel.site"
+        ],
+        "expiration": "Nov 20 07:05:43 2025 GMT"
+      },
+      "technology_stack": [],
+      "social_media": [],
+      "email_addresses": [
+        "contact@www.jntuk.edu.in",
+        "admin@www.jntuk.edu.in",
+        "info@www.jntuk.edu.in",
+        "sales@www.jntuk.edu.in",
+        "support@www.jntuk.edu.in",
+        "security@www.jntuk.edu.in"
+      ],
+      "ip_ranges": [
+        "184.168.120.0/24"
+      ]
+    }
+  },
+  "reconnaissance": {
+    "subdomains_found": 1,
+    "live_hosts_found": 1,
+    "subdomains": [
+      "www.jntuk.edu.in"
+    ],
+    "live_hosts": [
+      {
+        "hostname": "www.jntuk.edu.in"
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "total_count": 0,
+    "by_severity": {
+      "critical": [],
+      "high": [],
+      "medium": [],
+      "low": [],
+      "info": []
+    },
+    "details": []
+  },
+  "exploits": {},
+  "risk_assessment": {
+    "overall_risk": "LOW",
+    "risk_score": 0,
+    "risk_color": "#28a745",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "exploit_chains": 0,
+    "business_impact": {
+      "data_breach_risk": "LOW",
+      "service_disruption": "LOW",
+      "reputation_damage": "LOW",
+      "compliance_impact": "LOW"
+    },
+    "remediation_priority": []
+  },
+  "statistics": {
+    "total_subdomains": 1,
+    "total_live_hosts": 1,
+    "total_vulnerabilities": 0,
+    "severity_distribution": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "vulnerability_types": {},
+    "hosts_with_vulnerabilities": 0,
+    "scan_coverage": {
+      "domains_scanned": 1,
+      "services_detected": 0
+    }
+  },
+  "recommendations": {
+    "executive": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ],
+    "technical": [],
+    "immediate": [
+      "Fix 0 critical vulnerabilities immediately",
+      "Change all default credentials",
+      "Update all software components to latest versions",
+      "Enable security logging and monitoring"
+    ]
+  },
+  "appendix": {
+    "methodology": "\nElite Web Hunter employs a comprehensive multi-phase security testing methodology:\n\n1. Intelligence Gathering - OSINT collection, DNS enumeration, technology fingerprinting\n2. Subdomain Enumeration - Multiple techniques including brute force, certificate transparency, APIs\n3. Live Host Discovery - Service detection, technology stack identification\n4. OWASP Top 10 Testing - Comprehensive vulnerability testing covering all major categories\n5. AI-Enhanced Analysis - Machine learning-powered exploit analysis and risk assessment\n6. Professional Reporting - Executive and technical documentation with actionable recommendations\n        ",
+    "tools_used": [
+      "Elite Web Hunter v2.0 (Primary Scanner)",
+      "Advanced Subdomain Enumeration Engine",
+      "AI-Powered Vulnerability Classifier",
+      "OWASP Top 10 Testing Suite",
+      "Certificate Transparency Monitoring",
+      "Professional Report Generator"
+    ],
+    "references": [
+      "OWASP Top 10 2021 - https://owasp.org/Top10/",
+      "NIST Cybersecurity Framework - https://www.nist.gov/cyberframework",
+      "CWE Top 25 - https://cwe.mitre.org/top25/",
+      "SANS Top 20 Critical Controls - https://www.sans.org/critical-security-controls/",
+      "CVE Database - https://cve.mitre.org/"
+    ]
+  }
+}

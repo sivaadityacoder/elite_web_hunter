@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "target": "testphp.vulnweb.com",
+    "scan_date": "2025-09-13T08:01:52.622597",
+    "report_version": "2.0",
+    "scanner": "Elite Web Hunter v2.0"
+  },
+  "executive_summary": {
+    "overview": "Elite Web Hunter conducted a comprehensive security assessment of testphp.vulnweb.com and its associated infrastructure. \nThe assessment identified 1 subdomains, 1 live hosts, and \n6 security vulnerabilities across the target environment.\n\nThe assessment covered all major OWASP Top 10 vulnerability categories and utilized advanced AI-enhanced \ntesting methodologies to ensure comprehensive coverage and accurate results.",
+    "key_findings": [
+      "6 high-severity vulnerabilities that could lead to system compromise"
+    ],
+    "risk_level": "HIGH",
+    "recommendations": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ]
+  },
+  "intelligence": {
+    "google_intelligence": {
+      "exposed_files": [
+        {
+          "url": "http://testphp.vulnweb.com/documents/annual_report.pdf",
+          "title": "Annual Report 2024",
+          "description": "Contains financial information and organizational structure",
+          "risk_level": "medium"
+        }
+      ],
+      "sensitive_directories": [
+        {
+          "url": "http://testphp.vulnweb.com/admin/login.php",
+          "title": "Admin Login Portal",
+          "description": "Administrative access portal discovered",
+          "risk_level": "high"
+        },
+        {
+          "url": "http://testphp.vulnweb.com/admin/login.php",
+          "title": "Admin Login Portal",
+          "description": "Administrative access portal discovered",
+          "risk_level": "high"
+        }
+      ],
+      "information_leaks": [],
+      "error_pages": [],
+      "technology_disclosure": []
+    },
+    "subdomains": [],
+    "technologies": {
+      "web_server": "Nginx",
+      "cms": "unknown",
+      "frameworks": [],
+      "programming_languages": [
+        "PHP"
+      ],
+      "databases": [],
+      "cdn": "unknown",
+      "analytics": [],
+      "security_tools": [],
+      "headers": {
+        "Server": "nginx/1.19.0",
+        "Date": "Sat, 13 Sep 2025 08:00:25 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "X-Powered-By": "PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+        "Content-Encoding": "gzip"
+      },
+      "cookies": {},
+      "javascript_libraries": [],
+      "meta_tags": {}
+    },
+    "assets": {
+      "web_assets": [],
+      "api_endpoints": [],
+      "admin_panels": [
+        {
+          "url": "http://testphp.vulnweb.com/admin",
+          "status": 200,
+          "title": "Index of /admin/"
+        },
+        {
+          "url": "http://testphp.vulnweb.com/login.php",
+          "status": 200,
+          "title": "login page"
+        }
+      ],
+      "file_shares": [],
+      "databases": [],
+      "network_services": []
+    },
+    "hidden_resources": {
+      "backup_files": [],
+      "config_files": [
+        {
+          "url": "http://testphp.vulnweb.com/crossdomain.xml",
+          "size": 224,
+          "contains_sensitive": true
+        }
+      ],
+      "log_files": [],
+      "development_files": [],
+      "database_files": []
+    },
+    "social_intelligence": {
+      "email_patterns": [
+        "john.doe@testphp.vulnweb.com",
+        "johndoe@testphp.vulnweb.com",
+        "john@testphp.vulnweb.com",
+        "doe@testphp.vulnweb.com",
+        "jdoe@testphp.vulnweb.com"
+      ],
+      "employee_names": [],
+      "organizational_structure": {},
+      "social_media_presence": [],
+      "public_documents": []
+    }
+  },
+  "reconnaissance": {
+    "subdomains_found": 1,
+    "live_hosts_found": 1,
+    "subdomains": [
+      "testphp.vulnweb.com"
+    ],
+    "live_hosts": [
+      {
+        "hostname": "testphp.vulnweb.com"
+      }
+    ]
+  },
+  "vulnerabilities": {
+    "total_count": 6,
+    "by_severity": {
+      "critical": [],
+      "high": [
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "q",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via q parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?search=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "search",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via search parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?query=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "query",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via query parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?name=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "name",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via name parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?message=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "message",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via message parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "comment",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via comment parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        }
+      ],
+      "medium": [],
+      "low": [],
+      "info": []
+    },
+    "details": [
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "q",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via q parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      },
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?search=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "search",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via search parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      },
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?query=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "query",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via query parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      },
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?name=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "name",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via name parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      },
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?message=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "message",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via message parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      },
+      {
+        "type": "reflected_xss",
+        "severity": "high",
+        "url": "http://testphp.vulnweb.com?comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+        "parameter": "comment",
+        "payload": "<script>alert(\"XSS\")</script>",
+        "description": "Reflected XSS via comment parameter",
+        "impact": "Session hijacking, phishing, defacement",
+        "remediation": "Encode all user input before output"
+      }
+    ]
+  },
+  "exploits": {},
+  "risk_assessment": {
+    "overall_risk": "HIGH",
+    "risk_score": 42,
+    "risk_color": "#fd7e14",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 6,
+    "exploit_chains": 0,
+    "business_impact": {
+      "data_breach_risk": "LOW",
+      "service_disruption": "LOW",
+      "reputation_damage": "LOW",
+      "compliance_impact": "LOW"
+    },
+    "remediation_priority": [
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "q",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via q parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      },
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?search=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "search",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via search parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      },
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?query=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "query",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via query parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      },
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?name=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "name",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via name parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      },
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?message=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "message",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via message parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      },
+      {
+        "vulnerability": {
+          "type": "reflected_xss",
+          "severity": "high",
+          "url": "http://testphp.vulnweb.com?comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E",
+          "parameter": "comment",
+          "payload": "<script>alert(\"XSS\")</script>",
+          "description": "Reflected XSS via comment parameter",
+          "impact": "Session hijacking, phishing, defacement",
+          "remediation": "Encode all user input before output"
+        },
+        "priority_score": 2.5,
+        "priority_level": "HIGH"
+      }
+    ]
+  },
+  "statistics": {
+    "total_subdomains": 1,
+    "total_live_hosts": 1,
+    "total_vulnerabilities": 6,
+    "severity_distribution": {
+      "critical": 0,
+      "high": 6,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "vulnerability_types": {
+      "reflected_xss": 6
+    },
+    "hosts_with_vulnerabilities": 6,
+    "scan_coverage": {
+      "domains_scanned": 1,
+      "services_detected": 0
+    }
+  },
+  "recommendations": {
+    "executive": [
+      "Implement a comprehensive Web Application Firewall (WAF)",
+      "Establish regular security testing and code review processes",
+      "Create an incident response plan for security breaches",
+      "Invest in security training for development team"
+    ],
+    "technical": [],
+    "immediate": [
+      "Fix 0 critical vulnerabilities immediately",
+      "Change all default credentials",
+      "Update all software components to latest versions",
+      "Enable security logging and monitoring"
+    ]
+  },
+  "appendix": {
+    "methodology": "\nElite Web Hunter employs a comprehensive multi-phase security testing methodology:\n\n1. Intelligence Gathering - OSINT collection, DNS enumeration, technology fingerprinting\n2. Subdomain Enumeration - Multiple techniques including brute force, certificate transparency, APIs\n3. Live Host Discovery - Service detection, technology stack identification\n4. OWASP Top 10 Testing - Comprehensive vulnerability testing covering all major categories\n5. AI-Enhanced Analysis - Machine learning-powered exploit analysis and risk assessment\n6. Professional Reporting - Executive and technical documentation with actionable recommendations\n        ",
+    "tools_used": [
+      "Elite Web Hunter v2.0 (Primary Scanner)",
+      "Advanced Subdomain Enumeration Engine",
+      "AI-Powered Vulnerability Classifier",
+      "OWASP Top 10 Testing Suite",
+      "Certificate Transparency Monitoring",
+      "Professional Report Generator"
+    ],
+    "references": [
+      "OWASP Top 10 2021 - https://owasp.org/Top10/",
+      "NIST Cybersecurity Framework - https://www.nist.gov/cyberframework",
+      "CWE Top 25 - https://cwe.mitre.org/top25/",
+      "SANS Top 20 Critical Controls - https://www.sans.org/critical-security-controls/",
+      "CVE Database - https://cve.mitre.org/"
+    ]
+  }
+}
